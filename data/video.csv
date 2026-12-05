@@ -1,0 +1,6 @@
+id,publisher,price_basis,per_second_from,url
+bytedance/seedance-2.0,bytedance,official,0.070308,https://oceantoken.ai/models/bytedance/seedance-2.0
+bytedance/seedance-2.0-fast,bytedance,official,0.056246,https://oceantoken.ai/models/bytedance/seedance-2.0-fast
+bytedance/seedance-2.0-mini,bytedance,official,0.035154,https://oceantoken.ai/models/bytedance/seedance-2.0-mini
+bytedance/seedance-2.5,bytedance,official,0.1028,https://oceantoken.ai/models/bytedance/seedance-2.5
+bytedance/seedance-2.5-flash,bytedance,official,0.067252,https://oceantoken.ai/models/bytedance/seedance-2.5-flash

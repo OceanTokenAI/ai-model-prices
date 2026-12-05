@@ -1,0 +1,5303 @@
+{
+ "as_of": "2026-12-05",
+ "source": "https://oceantoken.ai/models",
+ "license": "CC-BY-4.0",
+ "models": [
+  {
+   "id": "aion-labs/aion-2.0",
+   "publisher": "aion-labs",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 131072,
+   "max_output_tokens": 32768,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning"
+   ],
+   "added": "2026-02-23",
+   "pricing": {
+    "input_per_1m_tokens": 0.8,
+    "output_per_1m_tokens": 1.6,
+    "cached_input_per_1m_tokens": 0.2
+   },
+   "url": "https://oceantoken.ai/models/aion-labs/aion-2.0"
+  },
+  {
+   "id": "aion-labs/aion-3.0-mini",
+   "publisher": "aion-labs",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 131072,
+   "max_output_tokens": 32768,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning"
+   ],
+   "added": "2026-07-07",
+   "pricing": {
+    "input_per_1m_tokens": 0.7,
+    "output_per_1m_tokens": 1.4,
+    "cached_input_per_1m_tokens": 0.18
+   },
+   "url": "https://oceantoken.ai/models/aion-labs/aion-3.0-mini"
+  },
+  {
+   "id": "aion-labs/aion-3.5",
+   "publisher": "aion-labs",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 262144,
+   "max_output_tokens": 32768,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning"
+   ],
+   "added": "2026-09-23",
+   "pricing": {
+    "input_per_1m_tokens": 3.0,
+    "output_per_1m_tokens": 6.0,
+    "cached_input_per_1m_tokens": 0.75
+   },
+   "url": "https://oceantoken.ai/models/aion-labs/aion-3.5"
+  },
+  {
+   "id": "aion-labs/aion-3.5-mini",
+   "publisher": "aion-labs",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 262144,
+   "max_output_tokens": 32768,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning"
+   ],
+   "added": "2026-09-23",
+   "pricing": {
+    "input_per_1m_tokens": 0.7,
+    "output_per_1m_tokens": 1.4,
+    "cached_input_per_1m_tokens": 0.18
+   },
+   "url": "https://oceantoken.ai/models/aion-labs/aion-3.5-mini"
+  },
+  {
+   "id": "aion-labs/aion-rp-llama-3.1-8b",
+   "publisher": "aion-labs",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 32768,
+   "max_output_tokens": 29491,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "knowledge_cutoff": "2023-12-31",
+   "added": "2025-02-04",
+   "pricing": {
+    "input_per_1m_tokens": 0.8,
+    "output_per_1m_tokens": 1.6
+   },
+   "url": "https://oceantoken.ai/models/aion-labs/aion-rp-llama-3.1-8b"
+  },
+  {
+   "id": "amazon/nova-2-lite-v1",
+   "publisher": "amazon",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 65535,
+   "input_modalities": [
+    "text",
+    "image",
+    "file",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "prompt_caching",
+    "reasoning",
+    "vision"
+   ],
+   "added": "2025-12-02",
+   "pricing": {
+    "input_per_1m_tokens": 0.3,
+    "output_per_1m_tokens": 2.5,
+    "cached_input_per_1m_tokens": 0.075
+   },
+   "url": "https://oceantoken.ai/models/amazon/nova-2-lite-v1"
+  },
+  {
+   "id": "amazon/nova-lite-v1",
+   "publisher": "amazon",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 300000,
+   "max_output_tokens": 5120,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "vision"
+   ],
+   "knowledge_cutoff": "2024-10-31",
+   "added": "2024-12-05",
+   "pricing": {
+    "input_per_1m_tokens": 0.06,
+    "output_per_1m_tokens": 0.24
+   },
+   "url": "https://oceantoken.ai/models/amazon/nova-lite-v1"
+  },
+  {
+   "id": "amazon/nova-micro-v1",
+   "publisher": "amazon",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 128000,
+   "max_output_tokens": 5120,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling"
+   ],
+   "knowledge_cutoff": "2024-10-31",
+   "added": "2024-12-05",
+   "pricing": {
+    "input_per_1m_tokens": 0.035,
+    "output_per_1m_tokens": 0.14
+   },
+   "url": "https://oceantoken.ai/models/amazon/nova-micro-v1"
+  },
+  {
+   "id": "amazon/nova-pro-v1",
+   "publisher": "amazon",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 300000,
+   "max_output_tokens": 5120,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "vision"
+   ],
+   "knowledge_cutoff": "2024-10-31",
+   "added": "2024-12-05",
+   "pricing": {
+    "input_per_1m_tokens": 0.8,
+    "output_per_1m_tokens": 3.2
+   },
+   "url": "https://oceantoken.ai/models/amazon/nova-pro-v1"
+  },
+  {
+   "id": "anthropic/claude-fable-5",
+   "publisher": "anthropic",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-06-09",
+   "pricing": {
+    "input_per_1m_tokens": 10.0,
+    "output_per_1m_tokens": 50.0,
+    "cached_input_per_1m_tokens": 1.0
+   },
+   "url": "https://oceantoken.ai/models/anthropic/claude-fable-5"
+  },
+  {
+   "id": "anthropic/claude-fable-5.1",
+   "publisher": "anthropic",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-01",
+   "pricing": {
+    "input_per_1m_tokens": 10.0,
+    "output_per_1m_tokens": 50.0,
+    "cached_input_per_1m_tokens": 0.25
+   },
+   "url": "https://oceantoken.ai/models/anthropic/claude-fable-5.1"
+  },
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "publisher": "anthropic",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-11-11",
+   "pricing": {
+    "input_per_1m_tokens": 8.0,
+    "output_per_1m_tokens": 40.0,
+    "cached_input_per_1m_tokens": 0.2
+   },
+   "url": "https://oceantoken.ai/models/anthropic/claude-fable-5.2"
+  },
+  {
+   "id": "anthropic/claude-haiku-4.5",
+   "publisher": "anthropic",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 200000,
+   "max_output_tokens": 64000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2025-10-15",
+   "pricing": {
+    "input_per_1m_tokens": 1.0,
+    "output_per_1m_tokens": 5.0,
+    "cached_input_per_1m_tokens": 0.1
+   },
+   "url": "https://oceantoken.ai/models/anthropic/claude-haiku-4.5"
+  },
+  {
+   "id": "anthropic/claude-haiku-5.5",
+   "publisher": "anthropic",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-10-07",
+   "pricing": {
+    "input_per_1m_tokens": 0.1,
+    "output_per_1m_tokens": 0.5,
+    "cached_input_per_1m_tokens": 0.01
+   },
+   "url": "https://oceantoken.ai/models/anthropic/claude-haiku-5.5"
+  },
+  {
+   "id": "anthropic/claude-opus-4.1",
+   "publisher": "anthropic",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 200000,
+   "max_output_tokens": 32000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "prompt_caching",
+    "reasoning",
+    "vision"
+   ],
+   "knowledge_cutoff": "2025-01-31",
+   "added": "2025-08-05",
+   "pricing": {
+    "input_per_1m_tokens": 15.0,
+    "output_per_1m_tokens": 75.0,
+    "cached_input_per_1m_tokens": 1.5
+   },
+   "url": "https://oceantoken.ai/models/anthropic/claude-opus-4.1"
+  },
+  {
+   "id": "anthropic/claude-opus-4.5",
+   "publisher": "anthropic",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 200000,
+   "max_output_tokens": 64000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2025-11-24",
+   "pricing": {
+    "input_per_1m_tokens": 5.0,
+    "output_per_1m_tokens": 25.0,
+    "cached_input_per_1m_tokens": 0.5
+   },
+   "url": "https://oceantoken.ai/models/anthropic/claude-opus-4.5"
+  },
+  {
+   "id": "anthropic/claude-opus-4.6",
+   "publisher": "anthropic",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-02-04",
+   "pricing": {
+    "input_per_1m_tokens": 5.0,
+    "output_per_1m_tokens": 25.0,
+    "cached_input_per_1m_tokens": 0.5
+   },
+   "url": "https://oceantoken.ai/models/anthropic/claude-opus-4.6"
+  },
+  {
+   "id": "anthropic/claude-opus-4.7",
+   "publisher": "anthropic",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-04-16",
+   "pricing": {
+    "input_per_1m_tokens": 5.0,
+    "output_per_1m_tokens": 25.0,
+    "cached_input_per_1m_tokens": 0.5
+   },
+   "url": "https://oceantoken.ai/models/anthropic/claude-opus-4.7"
+  },
+  {
+   "id": "anthropic/claude-opus-4.8",
+   "publisher": "anthropic",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-05-27",
+   "pricing": {
+    "input_per_1m_tokens": 5.0,
+    "output_per_1m_tokens": 25.0,
+    "cached_input_per_1m_tokens": 0.5
+   },
+   "url": "https://oceantoken.ai/models/anthropic/claude-opus-4.8"
+  },
+  {
+   "id": "anthropic/claude-opus-5",
+   "publisher": "anthropic",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-07-24",
+   "pricing": {
+    "input_per_1m_tokens": 5.0,
+    "output_per_1m_tokens": 25.0,
+    "cached_input_per_1m_tokens": 0.5
+   },
+   "url": "https://oceantoken.ai/models/anthropic/claude-opus-5"
+  },
+  {
+   "id": "anthropic/claude-opus-5.5",
+   "publisher": "anthropic",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-22",
+   "pricing": {
+    "input_per_1m_tokens": 4.0,
+    "output_per_1m_tokens": 20.0,
+    "cached_input_per_1m_tokens": 0.2
+   },
+   "url": "https://oceantoken.ai/models/anthropic/claude-opus-5.5"
+  },
+  {
+   "id": "anthropic/claude-sonnet-4.6",
+   "publisher": "anthropic",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-02-17",
+   "pricing": {
+    "input_per_1m_tokens": 3.0,
+    "output_per_1m_tokens": 15.0,
+    "cached_input_per_1m_tokens": 0.3
+   },
+   "url": "https://oceantoken.ai/models/anthropic/claude-sonnet-4.6"
+  },
+  {
+   "id": "anthropic/claude-sonnet-5",
+   "publisher": "anthropic",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-06-30",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 10.0,
+    "cached_input_per_1m_tokens": 0.2
+   },
+   "url": "https://oceantoken.ai/models/anthropic/claude-sonnet-5"
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.5",
+   "publisher": "anthropic",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-28",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 10.0,
+    "cached_input_per_1m_tokens": 0.1
+   },
+   "url": "https://oceantoken.ai/models/anthropic/claude-sonnet-5.5"
+  },
+  {
+   "id": "bytedance-seed/seed-2-1-turbo",
+   "publisher": "bytedance-seed",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 262144,
+   "max_output_tokens": 235929,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-08-12",
+   "pricing": {
+    "input_per_1m_tokens": 0.5,
+    "output_per_1m_tokens": 2.5
+   },
+   "url": "https://oceantoken.ai/models/bytedance-seed/seed-2-1-turbo"
+  },
+  {
+   "id": "bytedance-seed/seed-2.0-lite",
+   "publisher": "bytedance-seed",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 262144,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-03-10",
+   "pricing": {
+    "input_per_1m_tokens": 0.25,
+    "output_per_1m_tokens": 2.0
+   },
+   "url": "https://oceantoken.ai/models/bytedance-seed/seed-2.0-lite"
+  },
+  {
+   "id": "bytedance-seed/seed-2.0-mini",
+   "publisher": "bytedance-seed",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 262144,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-02-26",
+   "pricing": {
+    "input_per_1m_tokens": 0.1,
+    "output_per_1m_tokens": 0.4
+   },
+   "url": "https://oceantoken.ai/models/bytedance-seed/seed-2.0-mini"
+  },
+  {
+   "id": "bytedance/seedance-2.0",
+   "publisher": "bytedance",
+   "type": "video_generation",
+   "price_basis": "official",
+   "input_modalities": [
+    "text",
+    "image",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "video"
+   ],
+   "added": "2026-04-15",
+   "pricing": {
+    "per_second_from": 0.070308,
+    "by_resolution": [
+     {
+      "resolution": "480p",
+      "per_1m_tokens": 7.0,
+      "per_second": 0.070308
+     },
+     {
+      "resolution": "720p",
+      "per_1m_tokens": 7.0,
+      "per_second": 0.1512
+     },
+     {
+      "resolution": "1080p",
+      "per_1m_tokens": 7.7,
+      "per_second": 0.37422
+     },
+     {
+      "resolution": "4k",
+      "per_1m_tokens": 4.0,
+      "per_second": 0.7776
+     }
+    ]
+   },
+   "url": "https://oceantoken.ai/models/bytedance/seedance-2.0"
+  },
+  {
+   "id": "bytedance/seedance-2.0-fast",
+   "publisher": "bytedance",
+   "type": "video_generation",
+   "price_basis": "official",
+   "input_modalities": [
+    "text",
+    "image",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "video"
+   ],
+   "added": "2026-04-15",
+   "pricing": {
+    "per_second_from": 0.056246,
+    "by_resolution": [
+     {
+      "resolution": "480p",
+      "per_1m_tokens": 5.6,
+      "per_second": 0.056246
+     },
+     {
+      "resolution": "720p",
+      "per_1m_tokens": 5.6,
+      "per_second": 0.12096
+     }
+    ]
+   },
+   "url": "https://oceantoken.ai/models/bytedance/seedance-2.0-fast"
+  },
+  {
+   "id": "bytedance/seedance-2.0-mini",
+   "publisher": "bytedance",
+   "type": "video_generation",
+   "price_basis": "official",
+   "input_modalities": [
+    "text",
+    "image",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "video"
+   ],
+   "added": "2026-08-12",
+   "pricing": {
+    "per_second_from": 0.035154,
+    "by_resolution": [
+     {
+      "resolution": "480p",
+      "per_1m_tokens": 3.5,
+      "per_second": 0.035154
+     },
+     {
+      "resolution": "720p",
+      "per_1m_tokens": 3.5,
+      "per_second": 0.0756
+     }
+    ]
+   },
+   "url": "https://oceantoken.ai/models/bytedance/seedance-2.0-mini"
+  },
+  {
+   "id": "bytedance/seedance-2.5",
+   "publisher": "bytedance",
+   "type": "video_generation",
+   "price_basis": "official",
+   "input_modalities": [
+    "text",
+    "image",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "video"
+   ],
+   "added": "2026-08-07",
+   "pricing": {
+    "per_second_from": 0.1028,
+    "by_resolution": [
+     {
+      "resolution": "480p",
+      "per_1m_tokens": 10.7,
+      "per_second": 0.1028
+     },
+     {
+      "resolution": "720p",
+      "per_1m_tokens": 10.7,
+      "per_second": 0.23112
+     },
+     {
+      "resolution": "1080p",
+      "per_1m_tokens": 11.7,
+      "per_second": 0.56862
+     }
+    ]
+   },
+   "url": "https://oceantoken.ai/models/bytedance/seedance-2.5"
+  },
+  {
+   "id": "bytedance/seedance-2.5-flash",
+   "publisher": "bytedance",
+   "type": "video_generation",
+   "price_basis": "official",
+   "input_modalities": [
+    "text",
+    "image",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "video"
+   ],
+   "added": "2026-11-17",
+   "pricing": {
+    "per_second_from": 0.067252,
+    "by_resolution": [
+     {
+      "resolution": "480p",
+      "per_1m_tokens": 7.0,
+      "per_second": 0.067252
+     },
+     {
+      "resolution": "720p",
+      "per_1m_tokens": 7.0,
+      "per_second": 0.1512
+     }
+    ]
+   },
+   "url": "https://oceantoken.ai/models/bytedance/seedance-2.5-flash"
+  },
+  {
+   "id": "cohere/command-a",
+   "publisher": "cohere",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 256000,
+   "max_output_tokens": 8192,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "response_schema"
+   ],
+   "knowledge_cutoff": "2024-08-31",
+   "added": "2025-03-13",
+   "pricing": {
+    "input_per_1m_tokens": 2.5,
+    "output_per_1m_tokens": 10.0
+   },
+   "url": "https://oceantoken.ai/models/cohere/command-a"
+  },
+  {
+   "id": "cohere/command-a-plus",
+   "publisher": "cohere",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 192000,
+   "max_output_tokens": 64000,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-22",
+   "pricing": {
+    "input_per_1m_tokens": 0.3,
+    "output_per_1m_tokens": 1.5,
+    "cached_input_per_1m_tokens": 0.15
+   },
+   "url": "https://oceantoken.ai/models/cohere/command-a-plus"
+  },
+  {
+   "id": "deepseek/deepseek-chat",
+   "publisher": "deepseek",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 128000,
+   "max_output_tokens": 16000,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "response_schema"
+   ],
+   "knowledge_cutoff": "2024-07-31",
+   "added": "2024-12-26",
+   "pricing": {
+    "input_per_1m_tokens": 0.27,
+    "output_per_1m_tokens": 1.1,
+    "cached_input_per_1m_tokens": 0.07
+   },
+   "url": "https://oceantoken.ai/models/deepseek/deepseek-chat"
+  },
+  {
+   "id": "deepseek/deepseek-chat-v3.1",
+   "publisher": "deepseek",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 163840,
+   "max_output_tokens": 147456,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema"
+   ],
+   "knowledge_cutoff": "2025-03-31",
+   "added": "2025-08-21",
+   "pricing": {
+    "input_per_1m_tokens": 0.56,
+    "output_per_1m_tokens": 1.68,
+    "cached_input_per_1m_tokens": 0.07
+   },
+   "url": "https://oceantoken.ai/models/deepseek/deepseek-chat-v3.1"
+  },
+  {
+   "id": "deepseek/deepseek-r1-0528",
+   "publisher": "deepseek",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 163840,
+   "max_output_tokens": 32768,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema"
+   ],
+   "knowledge_cutoff": "2025-03-31",
+   "added": "2025-05-28",
+   "pricing": {
+    "input_per_1m_tokens": 0.55,
+    "output_per_1m_tokens": 2.19,
+    "cached_input_per_1m_tokens": 0.14
+   },
+   "url": "https://oceantoken.ai/models/deepseek/deepseek-r1-0528"
+  },
+  {
+   "id": "deepseek/deepseek-v3.2",
+   "publisher": "deepseek",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 163840,
+   "max_output_tokens": 65536,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema"
+   ],
+   "added": "2025-12-01",
+   "pricing": {
+    "input_per_1m_tokens": 0.28,
+    "output_per_1m_tokens": 0.42,
+    "cached_input_per_1m_tokens": 0.028
+   },
+   "url": "https://oceantoken.ai/models/deepseek/deepseek-v3.2"
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash",
+   "publisher": "deepseek",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 393216,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema"
+   ],
+   "added": "2026-04-24",
+   "pricing": {
+    "input_per_1m_tokens": 0.44,
+    "output_per_1m_tokens": 1.32,
+    "cached_input_per_1m_tokens": 0.014
+   },
+   "url": "https://oceantoken.ai/models/deepseek/deepseek-v4-flash"
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "publisher": "deepseek",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 384000,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema"
+   ],
+   "added": "2026-04-24",
+   "pricing": {
+    "input_per_1m_tokens": 1.32,
+    "output_per_1m_tokens": 3.96,
+    "cached_input_per_1m_tokens": 0.044
+   },
+   "url": "https://oceantoken.ai/models/deepseek/deepseek-v4-pro"
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "publisher": "deepseek",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 393216,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-10-17",
+   "pricing": {
+    "input_per_1m_tokens": 0.3,
+    "output_per_1m_tokens": 1.2,
+    "cached_input_per_1m_tokens": 0.006
+   },
+   "url": "https://oceantoken.ai/models/deepseek/deepseek-v4.1-flash-1017"
+  },
+  {
+   "id": "fireworks/ember-1",
+   "publisher": "fireworks",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 943718,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-24",
+   "pricing": {
+    "input_per_1m_tokens": 3.0,
+    "output_per_1m_tokens": 15.0,
+    "cached_input_per_1m_tokens": 0.3
+   },
+   "url": "https://oceantoken.ai/models/fireworks/ember-1"
+  },
+  {
+   "id": "google/gemini-2.5-flash",
+   "publisher": "google",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 65535,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text",
+    "audio"
+   ],
+   "capabilities": [
+    "audio_output",
+    "function_calling",
+    "prompt_caching",
+    "reasoning",
+    "vision",
+    "web_search"
+   ],
+   "added": "2025-06-17",
+   "retires": "2026-10-20",
+   "pricing": {
+    "input_per_1m_tokens": 0.3,
+    "output_per_1m_tokens": 2.5,
+    "audio_input_per_1m_tokens": 1.0
+   },
+   "url": "https://oceantoken.ai/models/google/gemini-2.5-flash",
+   "price_source": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
+  },
+  {
+   "id": "google/gemini-2.5-flash-lite",
+   "publisher": "google",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 65535,
+   "input_modalities": [
+    "text",
+    "image",
+    "file",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision",
+    "web_search"
+   ],
+   "knowledge_cutoff": "2025-01-31",
+   "added": "2025-07-22",
+   "retires": "2026-10-20",
+   "pricing": {
+    "input_per_1m_tokens": 0.1,
+    "output_per_1m_tokens": 0.4,
+    "audio_input_per_1m_tokens": 0.3
+   },
+   "url": "https://oceantoken.ai/models/google/gemini-2.5-flash-lite",
+   "price_source": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "id": "google/gemini-2.5-pro",
+   "publisher": "google",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 65536,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text",
+    "audio"
+   ],
+   "capabilities": [
+    "audio_output",
+    "function_calling",
+    "prompt_caching",
+    "reasoning",
+    "vision",
+    "web_search"
+   ],
+   "added": "2025-06-17",
+   "retires": "2026-10-20",
+   "pricing": {
+    "input_per_1m_tokens": 1.25,
+    "output_per_1m_tokens": 10.0
+   },
+   "url": "https://oceantoken.ai/models/google/gemini-2.5-pro",
+   "price_source": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
+  },
+  {
+   "id": "google/gemini-3-flash-preview",
+   "publisher": "google",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 65536,
+   "input_modalities": [
+    "text",
+    "image",
+    "file",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision",
+    "web_search"
+   ],
+   "added": "2025-12-17",
+   "pricing": {
+    "input_per_1m_tokens": 0.5,
+    "output_per_1m_tokens": 3.0,
+    "audio_input_per_1m_tokens": 1.0
+   },
+   "url": "https://oceantoken.ai/models/google/gemini-3-flash-preview",
+   "price_source": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "id": "google/gemini-3.1-flash-lite",
+   "publisher": "google",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 65536,
+   "input_modalities": [
+    "text",
+    "image",
+    "file",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-05-07",
+   "pricing": {
+    "input_per_1m_tokens": 0.25,
+    "output_per_1m_tokens": 1.5,
+    "audio_input_per_1m_tokens": 0.5
+   },
+   "url": "https://oceantoken.ai/models/google/gemini-3.1-flash-lite",
+   "price_source": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "id": "google/gemini-3.1-flash-tts-preview",
+   "publisher": "google",
+   "type": "audio_speech",
+   "price_basis": "official",
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "audio"
+   ],
+   "added": "2026-04-24",
+   "pricing": {
+    "input_per_1m_tokens": 1.0,
+    "audio_output_per_1m_tokens": 20.0
+   },
+   "url": "https://oceantoken.ai/models/google/gemini-3.1-flash-tts-preview",
+   "price_source": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "id": "google/gemini-3.1-pro-preview",
+   "publisher": "google",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 65536,
+   "input_modalities": [
+    "text",
+    "image",
+    "file",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision",
+    "web_search"
+   ],
+   "added": "2026-02-19",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 12.0
+   },
+   "url": "https://oceantoken.ai/models/google/gemini-3.1-pro-preview",
+   "price_source": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "id": "google/gemini-3.1-pro-preview-customtools",
+   "publisher": "google",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 65536,
+   "input_modalities": [
+    "text",
+    "image",
+    "file",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision",
+    "web_search"
+   ],
+   "added": "2026-02-25",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 12.0
+   },
+   "url": "https://oceantoken.ai/models/google/gemini-3.1-pro-preview-customtools",
+   "price_source": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "id": "google/gemini-3.5-flash",
+   "publisher": "google",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 65536,
+   "input_modalities": [
+    "text",
+    "image",
+    "file",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "knowledge_cutoff": "2025-01-01",
+   "added": "2026-05-19",
+   "pricing": {
+    "input_per_1m_tokens": 1.5,
+    "output_per_1m_tokens": 9.0
+   },
+   "url": "https://oceantoken.ai/models/google/gemini-3.5-flash",
+   "price_source": "https://cloud.google.com/vertex-ai/generative-ai/pricing"
+  },
+  {
+   "id": "google/gemini-3.5-flash-lite",
+   "publisher": "google",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 65536,
+   "input_modalities": [
+    "text",
+    "image",
+    "file",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-07-21",
+   "pricing": {
+    "input_per_1m_tokens": 0.3,
+    "output_per_1m_tokens": 2.5
+   },
+   "url": "https://oceantoken.ai/models/google/gemini-3.5-flash-lite",
+   "price_source": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "id": "google/gemini-3.5-transcribe",
+   "publisher": "google",
+   "type": "audio_transcription",
+   "price_basis": "official",
+   "input_modalities": [
+    "audio"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "added": "2026-09-25",
+   "pricing": {
+    "audio_input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 12.0
+   },
+   "url": "https://oceantoken.ai/models/google/gemini-3.5-transcribe",
+   "price_source": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "id": "google/gemini-4-argon",
+   "publisher": "google",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 65536,
+   "input_modalities": [
+    "text",
+    "image",
+    "file",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-04-27",
+   "retires": "2026-12-15",
+   "pricing": {
+    "input_per_1m_tokens": 4.0,
+    "output_per_1m_tokens": 20.0
+   },
+   "url": "https://oceantoken.ai/models/google/gemini-4-argon",
+   "price_source": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "id": "google/gemini-embedding-001",
+   "publisher": "google",
+   "type": "embedding",
+   "price_basis": "official",
+   "context_window": 2048,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "embeddings"
+   ],
+   "added": "2025-10-31",
+   "pricing": {
+    "input_per_1m_tokens": 0.15
+   },
+   "url": "https://oceantoken.ai/models/google/gemini-embedding-001",
+   "price_source": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "id": "google/gemini-embedding-2",
+   "publisher": "google",
+   "type": "embedding",
+   "price_basis": "official",
+   "context_window": 8192,
+   "input_modalities": [
+    "text",
+    "image",
+    "file",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "embeddings"
+   ],
+   "capabilities": [
+    "vision"
+   ],
+   "added": "2026-05-20",
+   "pricing": {
+    "input_per_1m_tokens": 0.2
+   },
+   "url": "https://oceantoken.ai/models/google/gemini-embedding-2",
+   "price_source": "https://aistudio.google.com/docs/pricing"
+  },
+  {
+   "id": "google/gemma-4-26b-a4b-it",
+   "publisher": "google",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 262144,
+   "max_output_tokens": 235929,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-04-03",
+   "pricing": {
+    "input_per_1m_tokens": 0.15,
+    "output_per_1m_tokens": 0.6
+   },
+   "url": "https://oceantoken.ai/models/google/gemma-4-26b-a4b-it"
+  },
+  {
+   "id": "inference-net/schematron-v2-small",
+   "publisher": "inference-net",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 128000,
+   "max_output_tokens": 8192,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "json_mode",
+    "prompt_caching",
+    "response_schema"
+   ],
+   "added": "2026-09-12",
+   "pricing": {
+    "input_per_1m_tokens": 0.05,
+    "output_per_1m_tokens": 0.23,
+    "cached_input_per_1m_tokens": 0.05
+   },
+   "url": "https://oceantoken.ai/models/inference-net/schematron-v2-small"
+  },
+  {
+   "id": "inference-net/schematron-v2-turbo",
+   "publisher": "inference-net",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 128000,
+   "max_output_tokens": 8192,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "json_mode",
+    "prompt_caching",
+    "response_schema"
+   ],
+   "added": "2026-09-12",
+   "pricing": {
+    "input_per_1m_tokens": 0.03,
+    "output_per_1m_tokens": 0.15,
+    "cached_input_per_1m_tokens": 0.03
+   },
+   "url": "https://oceantoken.ai/models/inference-net/schematron-v2-turbo"
+  },
+  {
+   "id": "mancer/weaver",
+   "publisher": "mancer",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 8000,
+   "max_output_tokens": 6000,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "json_mode",
+    "prompt_caching"
+   ],
+   "knowledge_cutoff": "2023-06-30",
+   "added": "2023-08-02",
+   "pricing": {
+    "input_per_1m_tokens": 0.3,
+    "output_per_1m_tokens": 0.5,
+    "cached_input_per_1m_tokens": 0.3
+   },
+   "url": "https://oceantoken.ai/models/mancer/weaver"
+  },
+  {
+   "id": "meta/muse-spark-1.3",
+   "publisher": "meta",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 943718,
+   "input_modalities": [
+    "text",
+    "image",
+    "file",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-02",
+   "pricing": {
+    "input_per_1m_tokens": 1.25,
+    "output_per_1m_tokens": 4.25,
+    "cached_input_per_1m_tokens": 0.15
+   },
+   "url": "https://oceantoken.ai/models/meta/muse-spark-1.3"
+  },
+  {
+   "id": "microsoft/phi-4",
+   "publisher": "microsoft",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 16384,
+   "max_output_tokens": 14745,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "json_mode",
+    "response_schema"
+   ],
+   "knowledge_cutoff": "2024-06-30",
+   "added": "2025-01-10",
+   "retires": "2026-12-31",
+   "pricing": {
+    "input_per_1m_tokens": 0.125,
+    "output_per_1m_tokens": 0.5
+   },
+   "url": "https://oceantoken.ai/models/microsoft/phi-4"
+  },
+  {
+   "id": "minimax/minimax-m2.5",
+   "publisher": "minimax",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 65536,
+   "max_output_tokens": 176947,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema"
+   ],
+   "added": "2026-02-12",
+   "pricing": {
+    "input_per_1m_tokens": 0.3,
+    "output_per_1m_tokens": 1.2,
+    "cached_input_per_1m_tokens": 0.03
+   },
+   "url": "https://oceantoken.ai/models/minimax/minimax-m2.5"
+  },
+  {
+   "id": "minimax/minimax-m3",
+   "publisher": "minimax",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 524288,
+   "max_output_tokens": 512000,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-05-31",
+   "pricing": {
+    "input_per_1m_tokens": 0.3,
+    "output_per_1m_tokens": 1.2,
+    "cached_input_per_1m_tokens": 0.06
+   },
+   "url": "https://oceantoken.ai/models/minimax/minimax-m3"
+  },
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "publisher": "minimax",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 524288,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-10-19",
+   "pricing": {
+    "input_per_1m_tokens": 0.15,
+    "output_per_1m_tokens": 0.6,
+    "cached_input_per_1m_tokens": 0.015
+   },
+   "url": "https://oceantoken.ai/models/minimax/minimax-m3.1-flash"
+  },
+  {
+   "id": "mistralai/codestral-2508",
+   "publisher": "mistralai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 256000,
+   "max_output_tokens": 204800,
+   "input_modalities": [
+    "text",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "response_schema"
+   ],
+   "knowledge_cutoff": "2025-03-31",
+   "added": "2025-08-01",
+   "pricing": {
+    "input_per_1m_tokens": 0.3,
+    "output_per_1m_tokens": 0.9,
+    "cached_input_per_1m_tokens": 0.03
+   },
+   "url": "https://oceantoken.ai/models/mistralai/codestral-2508"
+  },
+  {
+   "id": "mistralai/devstral-2512",
+   "publisher": "mistralai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 262144,
+   "max_output_tokens": 209715,
+   "input_modalities": [
+    "text",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "response_schema"
+   ],
+   "added": "2025-12-09",
+   "pricing": {
+    "input_per_1m_tokens": 0.4,
+    "output_per_1m_tokens": 2.0,
+    "cached_input_per_1m_tokens": 0.04
+   },
+   "url": "https://oceantoken.ai/models/mistralai/devstral-2512"
+  },
+  {
+   "id": "mistralai/ministral-14b-2512",
+   "publisher": "mistralai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 262144,
+   "max_output_tokens": 209715,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2025-12-02",
+   "pricing": {
+    "input_per_1m_tokens": 0.2,
+    "output_per_1m_tokens": 0.2,
+    "cached_input_per_1m_tokens": 0.02
+   },
+   "url": "https://oceantoken.ai/models/mistralai/ministral-14b-2512"
+  },
+  {
+   "id": "mistralai/ministral-3b-2512",
+   "publisher": "mistralai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 131072,
+   "max_output_tokens": 104857,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2025-12-02",
+   "pricing": {
+    "input_per_1m_tokens": 0.1,
+    "output_per_1m_tokens": 0.1,
+    "cached_input_per_1m_tokens": 0.01
+   },
+   "url": "https://oceantoken.ai/models/mistralai/ministral-3b-2512"
+  },
+  {
+   "id": "mistralai/ministral-8b-2512",
+   "publisher": "mistralai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 262144,
+   "max_output_tokens": 209715,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2025-12-02",
+   "pricing": {
+    "input_per_1m_tokens": 0.15,
+    "output_per_1m_tokens": 0.15,
+    "cached_input_per_1m_tokens": 0.015
+   },
+   "url": "https://oceantoken.ai/models/mistralai/ministral-8b-2512"
+  },
+  {
+   "id": "mistralai/mistral-large-2407",
+   "publisher": "mistralai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 131072,
+   "max_output_tokens": 104857,
+   "input_modalities": [
+    "text",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "response_schema"
+   ],
+   "knowledge_cutoff": "2024-03-31",
+   "added": "2024-11-19",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 6.0,
+    "cached_input_per_1m_tokens": 0.2
+   },
+   "url": "https://oceantoken.ai/models/mistralai/mistral-large-2407"
+  },
+  {
+   "id": "mistralai/mistral-large-2512",
+   "publisher": "mistralai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 262144,
+   "max_output_tokens": 209715,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2025-12-01",
+   "pricing": {
+    "input_per_1m_tokens": 0.5,
+    "output_per_1m_tokens": 1.5,
+    "cached_input_per_1m_tokens": 0.05
+   },
+   "url": "https://oceantoken.ai/models/mistralai/mistral-large-2512"
+  },
+  {
+   "id": "mistralai/mistral-large-4-0",
+   "publisher": "mistralai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 262144,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-10-06",
+   "pricing": {
+    "input_per_1m_tokens": 0.7,
+    "output_per_1m_tokens": 2.1,
+    "cached_input_per_1m_tokens": 0.07
+   },
+   "url": "https://oceantoken.ai/models/mistralai/mistral-large-4-0"
+  },
+  {
+   "id": "mistralai/mistral-medium-3-5",
+   "publisher": "mistralai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 262144,
+   "max_output_tokens": 209715,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-04-30",
+   "retires": "2027-01-31",
+   "pricing": {
+    "input_per_1m_tokens": 1.5,
+    "output_per_1m_tokens": 7.5
+   },
+   "url": "https://oceantoken.ai/models/mistralai/mistral-medium-3-5"
+  },
+  {
+   "id": "mistralai/mistral-saba",
+   "publisher": "mistralai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 32768,
+   "max_output_tokens": 26214,
+   "input_modalities": [
+    "text",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "response_schema"
+   ],
+   "knowledge_cutoff": "2024-09-30",
+   "added": "2025-02-17",
+   "pricing": {
+    "input_per_1m_tokens": 0.2,
+    "output_per_1m_tokens": 0.6,
+    "cached_input_per_1m_tokens": 0.02
+   },
+   "url": "https://oceantoken.ai/models/mistralai/mistral-saba"
+  },
+  {
+   "id": "mistralai/mistral-small-2603",
+   "publisher": "mistralai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 262144,
+   "max_output_tokens": 209715,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-03-16",
+   "pricing": {
+    "input_per_1m_tokens": 0.15,
+    "output_per_1m_tokens": 0.6,
+    "cached_input_per_1m_tokens": 0.015
+   },
+   "url": "https://oceantoken.ai/models/mistralai/mistral-small-2603"
+  },
+  {
+   "id": "moonshotai/kimi-k2-thinking",
+   "publisher": "moonshotai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 262144,
+   "max_output_tokens": 98304,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "prompt_caching",
+    "reasoning"
+   ],
+   "added": "2025-11-06",
+   "pricing": {
+    "input_per_1m_tokens": 0.6,
+    "output_per_1m_tokens": 2.5,
+    "cached_input_per_1m_tokens": 0.15
+   },
+   "url": "https://oceantoken.ai/models/moonshotai/kimi-k2-thinking"
+  },
+  {
+   "id": "moonshotai/kimi-k2.5",
+   "publisher": "moonshotai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 262144,
+   "max_output_tokens": 235929,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-01-27",
+   "pricing": {
+    "input_per_1m_tokens": 0.6,
+    "output_per_1m_tokens": 3.0,
+    "cached_input_per_1m_tokens": 0.1
+   },
+   "url": "https://oceantoken.ai/models/moonshotai/kimi-k2.5"
+  },
+  {
+   "id": "moonshotai/kimi-k2.6",
+   "publisher": "moonshotai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 262144,
+   "max_output_tokens": 235929,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-04-20",
+   "pricing": {
+    "input_per_1m_tokens": 0.95,
+    "output_per_1m_tokens": 4.0,
+    "cached_input_per_1m_tokens": 0.16
+   },
+   "url": "https://oceantoken.ai/models/moonshotai/kimi-k2.6"
+  },
+  {
+   "id": "moonshotai/kimi-k2.7-code",
+   "publisher": "moonshotai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 262144,
+   "max_output_tokens": 235929,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-06-12",
+   "pricing": {
+    "input_per_1m_tokens": 0.95,
+    "output_per_1m_tokens": 4.0,
+    "cached_input_per_1m_tokens": 0.19
+   },
+   "url": "https://oceantoken.ai/models/moonshotai/kimi-k2.7-code"
+  },
+  {
+   "id": "moonshotai/kimi-k3",
+   "publisher": "moonshotai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 943718,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-07-16",
+   "pricing": {
+    "input_per_1m_tokens": 3.0,
+    "output_per_1m_tokens": 15.0,
+    "cached_input_per_1m_tokens": 0.3
+   },
+   "url": "https://oceantoken.ai/models/moonshotai/kimi-k3"
+  },
+  {
+   "id": "moonshotai/kimi-k3.1-pro",
+   "publisher": "moonshotai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 943718,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-10-23",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 10.0,
+    "cached_input_per_1m_tokens": 0.2
+   },
+   "url": "https://oceantoken.ai/models/moonshotai/kimi-k3.1-pro"
+  },
+  {
+   "id": "morph/morph-v3-fast",
+   "publisher": "morph",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 262144,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "json_mode",
+    "response_schema"
+   ],
+   "added": "2025-07-07",
+   "pricing": {
+    "input_per_1m_tokens": 0.8,
+    "output_per_1m_tokens": 1.2
+   },
+   "url": "https://oceantoken.ai/models/morph/morph-v3-fast"
+  },
+  {
+   "id": "morph/morph-v3-large",
+   "publisher": "morph",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 262144,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "json_mode",
+    "response_schema"
+   ],
+   "added": "2025-07-07",
+   "pricing": {
+    "input_per_1m_tokens": 0.9,
+    "output_per_1m_tokens": 1.9
+   },
+   "url": "https://oceantoken.ai/models/morph/morph-v3-large"
+  },
+  {
+   "id": "openai/gpt-4.1",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1047576,
+   "max_output_tokens": 32768,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "response_schema",
+    "vision",
+    "web_search"
+   ],
+   "knowledge_cutoff": "2024-06-30",
+   "added": "2025-04-14",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 8.0,
+    "cached_input_per_1m_tokens": 0.5
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-4.1"
+  },
+  {
+   "id": "openai/gpt-4.1-mini",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1047576,
+   "max_output_tokens": 32768,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "response_schema",
+    "vision",
+    "web_search"
+   ],
+   "knowledge_cutoff": "2024-06-30",
+   "added": "2025-04-14",
+   "pricing": {
+    "input_per_1m_tokens": 0.4,
+    "output_per_1m_tokens": 1.6,
+    "cached_input_per_1m_tokens": 0.1
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-4.1-mini"
+  },
+  {
+   "id": "openai/gpt-4.1-nano",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1047576,
+   "max_output_tokens": 942818,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "response_schema",
+    "vision"
+   ],
+   "knowledge_cutoff": "2024-06-30",
+   "added": "2025-04-14",
+   "pricing": {
+    "input_per_1m_tokens": 0.1,
+    "output_per_1m_tokens": 0.4,
+    "cached_input_per_1m_tokens": 0.03
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-4.1-nano"
+  },
+  {
+   "id": "openai/gpt-4o",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 128000,
+   "max_output_tokens": 16384,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "response_schema",
+    "vision"
+   ],
+   "knowledge_cutoff": "2023-10-31",
+   "added": "2024-05-13",
+   "pricing": {
+    "input_per_1m_tokens": 2.5,
+    "output_per_1m_tokens": 10.0,
+    "cached_input_per_1m_tokens": 1.25
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-4o"
+  },
+  {
+   "id": "openai/gpt-4o-2024-11-20",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 128000,
+   "max_output_tokens": 16384,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "response_schema",
+    "vision"
+   ],
+   "knowledge_cutoff": "2023-10-31",
+   "added": "2024-11-20",
+   "pricing": {
+    "input_per_1m_tokens": 2.5,
+    "output_per_1m_tokens": 10.0,
+    "cached_input_per_1m_tokens": 1.25
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-4o-2024-11-20"
+  },
+  {
+   "id": "openai/gpt-5",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 400000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision",
+    "web_search"
+   ],
+   "knowledge_cutoff": "2024-09-30",
+   "added": "2025-08-07",
+   "retires": "2026-12-11",
+   "pricing": {
+    "input_per_1m_tokens": 1.25,
+    "output_per_1m_tokens": 10.0,
+    "cached_input_per_1m_tokens": 0.125
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5"
+  },
+  {
+   "id": "openai/gpt-5-mini",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 400000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision",
+    "web_search"
+   ],
+   "knowledge_cutoff": "2024-05-31",
+   "added": "2025-08-07",
+   "retires": "2026-12-11",
+   "pricing": {
+    "input_per_1m_tokens": 0.25,
+    "output_per_1m_tokens": 2.0,
+    "cached_input_per_1m_tokens": 0.025
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5-mini"
+  },
+  {
+   "id": "openai/gpt-5-nano",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 400000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision",
+    "web_search"
+   ],
+   "knowledge_cutoff": "2024-05-31",
+   "added": "2025-08-07",
+   "retires": "2026-12-11",
+   "pricing": {
+    "input_per_1m_tokens": 0.05,
+    "output_per_1m_tokens": 0.4,
+    "cached_input_per_1m_tokens": 0.005
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5-nano"
+  },
+  {
+   "id": "openai/gpt-5-pro",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 400000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "reasoning",
+    "response_schema",
+    "vision",
+    "web_search"
+   ],
+   "knowledge_cutoff": "2024-09-30",
+   "added": "2025-10-06",
+   "retires": "2026-12-11",
+   "pricing": {
+    "input_per_1m_tokens": 15.0,
+    "output_per_1m_tokens": 120.0
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5-pro"
+  },
+  {
+   "id": "openai/gpt-5.1",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 400000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision",
+    "web_search"
+   ],
+   "added": "2025-11-13",
+   "pricing": {
+    "input_per_1m_tokens": 1.25,
+    "output_per_1m_tokens": 10.0,
+    "cached_input_per_1m_tokens": 0.125
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5.1"
+  },
+  {
+   "id": "openai/gpt-5.2",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 400000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision",
+    "web_search"
+   ],
+   "added": "2025-12-10",
+   "pricing": {
+    "input_per_1m_tokens": 1.75,
+    "output_per_1m_tokens": 14.0,
+    "cached_input_per_1m_tokens": 0.175
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5.2"
+  },
+  {
+   "id": "openai/gpt-5.3-codex",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 400000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision",
+    "web_search"
+   ],
+   "added": "2026-02-24",
+   "pricing": {
+    "input_per_1m_tokens": 1.75,
+    "output_per_1m_tokens": 14.0,
+    "cached_input_per_1m_tokens": 0.175
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5.3-codex"
+  },
+  {
+   "id": "openai/gpt-5.4",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-03-05",
+   "pricing": {
+    "input_per_1m_tokens": 2.5,
+    "output_per_1m_tokens": 15.0,
+    "cached_input_per_1m_tokens": 0.25
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5.4"
+  },
+  {
+   "id": "openai/gpt-5.4-mini",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 400000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision",
+    "web_search"
+   ],
+   "knowledge_cutoff": "2025-08-31",
+   "added": "2026-03-17",
+   "pricing": {
+    "input_per_1m_tokens": 0.75,
+    "output_per_1m_tokens": 4.5,
+    "cached_input_per_1m_tokens": 0.075
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5.4-mini"
+  },
+  {
+   "id": "openai/gpt-5.4-nano",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 400000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision",
+    "web_search"
+   ],
+   "knowledge_cutoff": "2025-08-31",
+   "added": "2026-03-17",
+   "pricing": {
+    "input_per_1m_tokens": 0.2,
+    "output_per_1m_tokens": 1.25,
+    "cached_input_per_1m_tokens": 0.02
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5.4-nano"
+  },
+  {
+   "id": "openai/gpt-5.4-pro",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision",
+    "web_search"
+   ],
+   "added": "2026-03-05",
+   "pricing": {
+    "input_per_1m_tokens": 30.0,
+    "output_per_1m_tokens": 180.0,
+    "cached_input_per_1m_tokens": 3.0
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5.4-pro"
+  },
+  {
+   "id": "openai/gpt-5.5",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision",
+    "web_search"
+   ],
+   "knowledge_cutoff": "2025-12-01",
+   "added": "2026-04-24",
+   "pricing": {
+    "input_per_1m_tokens": 5.0,
+    "output_per_1m_tokens": 30.0,
+    "cached_input_per_1m_tokens": 0.5
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5.5"
+  },
+  {
+   "id": "openai/gpt-5.5-pro",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "knowledge_cutoff": "2025-12-01",
+   "added": "2026-04-24",
+   "pricing": {
+    "input_per_1m_tokens": 30.0,
+    "output_per_1m_tokens": 180.0
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5.5-pro"
+  },
+  {
+   "id": "openai/gpt-5.6-luna",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "knowledge_cutoff": "2026-02-16",
+   "added": "2026-07-09",
+   "pricing": {
+    "input_per_1m_tokens": 0.2,
+    "output_per_1m_tokens": 1.2,
+    "cached_input_per_1m_tokens": 0.02
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5.6-luna"
+  },
+  {
+   "id": "openai/gpt-5.6-luna-pro",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "knowledge_cutoff": "2026-02-16",
+   "added": "2026-07-09",
+   "pricing": {
+    "input_per_1m_tokens": 0.2,
+    "output_per_1m_tokens": 1.2,
+    "cached_input_per_1m_tokens": 0.02
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5.6-luna-pro"
+  },
+  {
+   "id": "openai/gpt-5.6-sol",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "knowledge_cutoff": "2026-02-16",
+   "added": "2026-07-09",
+   "pricing": {
+    "input_per_1m_tokens": 5.0,
+    "output_per_1m_tokens": 30.0,
+    "cached_input_per_1m_tokens": 0.5
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5.6-sol"
+  },
+  {
+   "id": "openai/gpt-5.6-sol-pro",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "knowledge_cutoff": "2026-02-16",
+   "added": "2026-07-09",
+   "pricing": {
+    "input_per_1m_tokens": 5.0,
+    "output_per_1m_tokens": 30.0,
+    "cached_input_per_1m_tokens": 0.5
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5.6-sol-pro"
+  },
+  {
+   "id": "openai/gpt-5.6-terra",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "knowledge_cutoff": "2026-02-16",
+   "added": "2026-07-09",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 12.0,
+    "cached_input_per_1m_tokens": 0.2
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5.6-terra"
+  },
+  {
+   "id": "openai/gpt-5.6-terra-pro",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "knowledge_cutoff": "2026-02-16",
+   "added": "2026-07-09",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 12.0,
+    "cached_input_per_1m_tokens": 0.2
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-5.6-terra-pro"
+  },
+  {
+   "id": "openai/gpt-6-astra",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-04",
+   "pricing": {
+    "input_per_1m_tokens": 10.0,
+    "output_per_1m_tokens": 50.0,
+    "cached_input_per_1m_tokens": 1.0
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-6-astra"
+  },
+  {
+   "id": "openai/gpt-6-astra-pro",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-04",
+   "pricing": {
+    "input_per_1m_tokens": 10.0,
+    "output_per_1m_tokens": 50.0,
+    "cached_input_per_1m_tokens": 1.0
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-6-astra-pro"
+  },
+  {
+   "id": "openai/gpt-6-luna",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-22",
+   "pricing": {
+    "input_per_1m_tokens": 0.1,
+    "output_per_1m_tokens": 0.5,
+    "cached_input_per_1m_tokens": 0.01
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-6-luna"
+  },
+  {
+   "id": "openai/gpt-6-luna-pro",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-22",
+   "pricing": {
+    "input_per_1m_tokens": 0.1,
+    "output_per_1m_tokens": 0.5,
+    "cached_input_per_1m_tokens": 0.01
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-6-luna-pro"
+  },
+  {
+   "id": "openai/gpt-6-sol",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-22",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 10.0,
+    "cached_input_per_1m_tokens": 0.2
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-6-sol"
+  },
+  {
+   "id": "openai/gpt-6-sol-pro",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-22",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 10.0,
+    "cached_input_per_1m_tokens": 0.2
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-6-sol-pro"
+  },
+  {
+   "id": "openai/gpt-6.1-sol",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-29",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 10.0,
+    "cached_input_per_1m_tokens": 0.1
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-6.1-sol"
+  },
+  {
+   "id": "openai/gpt-6.1-sol-pro",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-29",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 10.0,
+    "cached_input_per_1m_tokens": 0.1
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-6.1-sol-pro"
+  },
+  {
+   "id": "openai/gpt-6.1-terra",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-10-26",
+   "pricing": {
+    "input_per_1m_tokens": 1.0,
+    "output_per_1m_tokens": 5.0,
+    "cached_input_per_1m_tokens": 0.05
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-6.1-terra"
+  },
+  {
+   "id": "openai/gpt-6.2-astra",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-11-17",
+   "pricing": {
+    "input_per_1m_tokens": 8.0,
+    "output_per_1m_tokens": 40.0,
+    "cached_input_per_1m_tokens": 0.4
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-6.2-astra"
+  },
+  {
+   "id": "openai/gpt-6.2-sol",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-11-17",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 10.0,
+    "cached_input_per_1m_tokens": 0.1
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-6.2-sol"
+  },
+  {
+   "id": "openai/gpt-chat-latest",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 400000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-05-05",
+   "pricing": {
+    "input_per_1m_tokens": 5.0,
+    "output_per_1m_tokens": 30.0,
+    "cached_input_per_1m_tokens": 0.5
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-chat-latest"
+  },
+  {
+   "id": "perceptron/perceptron-mk1.5",
+   "publisher": "perceptron",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 36864,
+   "max_output_tokens": 8192,
+   "input_modalities": [
+    "text",
+    "image",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-25",
+   "pricing": {
+    "input_per_1m_tokens": 0.15,
+    "output_per_1m_tokens": 1.5
+   },
+   "url": "https://oceantoken.ai/models/perceptron/perceptron-mk1.5"
+  },
+  {
+   "id": "perplexity/sonar",
+   "publisher": "perplexity",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 127072,
+   "max_output_tokens": 114364,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "vision"
+   ],
+   "added": "2025-01-27",
+   "pricing": {
+    "input_per_1m_tokens": 1.0,
+    "output_per_1m_tokens": 1.0
+   },
+   "url": "https://oceantoken.ai/models/perplexity/sonar"
+  },
+  {
+   "id": "perplexity/sonar-deep-research",
+   "publisher": "perplexity",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 128000,
+   "max_output_tokens": 115200,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "reasoning"
+   ],
+   "added": "2025-03-07",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 8.0
+   },
+   "url": "https://oceantoken.ai/models/perplexity/sonar-deep-research"
+  },
+  {
+   "id": "perplexity/sonar-pro",
+   "publisher": "perplexity",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 200000,
+   "max_output_tokens": 8000,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "vision"
+   ],
+   "added": "2025-03-07",
+   "pricing": {
+    "input_per_1m_tokens": 3.0,
+    "output_per_1m_tokens": 15.0
+   },
+   "url": "https://oceantoken.ai/models/perplexity/sonar-pro"
+  },
+  {
+   "id": "perplexity/sonar-pro-search",
+   "publisher": "perplexity",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 200000,
+   "max_output_tokens": 8000,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2025-10-30",
+   "pricing": {
+    "input_per_1m_tokens": 3.0,
+    "output_per_1m_tokens": 15.0
+   },
+   "url": "https://oceantoken.ai/models/perplexity/sonar-pro-search"
+  },
+  {
+   "id": "perplexity/sonar-reasoning-pro",
+   "publisher": "perplexity",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 128000,
+   "max_output_tokens": 115200,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "reasoning",
+    "vision"
+   ],
+   "added": "2025-03-07",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 8.0
+   },
+   "url": "https://oceantoken.ai/models/perplexity/sonar-reasoning-pro"
+  },
+  {
+   "id": "qwen/qwen-plus",
+   "publisher": "qwen",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 995904,
+   "max_output_tokens": 32768,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "response_schema"
+   ],
+   "knowledge_cutoff": "2025-03-31",
+   "added": "2025-02-01",
+   "pricing": {
+    "input_per_1m_tokens": 0.26,
+    "output_per_1m_tokens": 0.78,
+    "cached_input_per_1m_tokens": 0.052
+   },
+   "url": "https://oceantoken.ai/models/qwen/qwen-plus"
+  },
+  {
+   "id": "qwen/qwen3-coder-flash",
+   "publisher": "qwen",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 997952,
+   "max_output_tokens": 65536,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching"
+   ],
+   "knowledge_cutoff": "2025-06-30",
+   "added": "2025-09-17",
+   "pricing": {
+    "input_per_1m_tokens": 0.195,
+    "output_per_1m_tokens": 0.975,
+    "cached_input_per_1m_tokens": 0.039
+   },
+   "url": "https://oceantoken.ai/models/qwen/qwen3-coder-flash"
+  },
+  {
+   "id": "qwen/qwen3.5-27b",
+   "publisher": "qwen",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 258048,
+   "max_output_tokens": 81920,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-02-25",
+   "pricing": {
+    "input_per_1m_tokens": 0.195,
+    "output_per_1m_tokens": 1.56
+   },
+   "url": "https://oceantoken.ai/models/qwen/qwen3.5-27b"
+  },
+  {
+   "id": "qwen/qwen3.5-35b-a3b",
+   "publisher": "qwen",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 258048,
+   "max_output_tokens": 81920,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-02-25",
+   "pricing": {
+    "input_per_1m_tokens": 0.1625,
+    "output_per_1m_tokens": 1.3
+   },
+   "url": "https://oceantoken.ai/models/qwen/qwen3.5-35b-a3b"
+  },
+  {
+   "id": "qwen/qwen3.5-plus-20260420",
+   "publisher": "qwen",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 983616,
+   "max_output_tokens": 65536,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-04-27",
+   "pricing": {
+    "input_per_1m_tokens": 0.3,
+    "output_per_1m_tokens": 1.8
+   },
+   "url": "https://oceantoken.ai/models/qwen/qwen3.5-plus-20260420"
+  },
+  {
+   "id": "qwen/qwen3.6-27b",
+   "publisher": "qwen",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 258048,
+   "max_output_tokens": 65536,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-04-27",
+   "pricing": {
+    "input_per_1m_tokens": 0.45,
+    "output_per_1m_tokens": 2.7
+   },
+   "url": "https://oceantoken.ai/models/qwen/qwen3.6-27b"
+  },
+  {
+   "id": "qwen/qwen3.6-flash",
+   "publisher": "qwen",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 983616,
+   "max_output_tokens": 65536,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-04-27",
+   "pricing": {
+    "input_per_1m_tokens": 0.1875,
+    "output_per_1m_tokens": 1.125
+   },
+   "url": "https://oceantoken.ai/models/qwen/qwen3.6-flash"
+  },
+  {
+   "id": "qwen/qwen3.6-plus",
+   "publisher": "qwen",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 983616,
+   "max_output_tokens": 65536,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-04-02",
+   "pricing": {
+    "input_per_1m_tokens": 0.325,
+    "output_per_1m_tokens": 1.95
+   },
+   "url": "https://oceantoken.ai/models/qwen/qwen3.6-plus"
+  },
+  {
+   "id": "qwen/qwen3.7-flash",
+   "publisher": "qwen",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 983616,
+   "max_output_tokens": 65536,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "vision"
+   ],
+   "added": "2026-07-27",
+   "pricing": {
+    "input_per_1m_tokens": 0.03,
+    "output_per_1m_tokens": 0.13,
+    "cached_input_per_1m_tokens": 0.006
+   },
+   "url": "https://oceantoken.ai/models/qwen/qwen3.7-flash"
+  },
+  {
+   "id": "qwen/qwen3.7-max",
+   "publisher": "qwen",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 983616,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema"
+   ],
+   "added": "2026-05-21",
+   "pricing": {
+    "input_per_1m_tokens": 1.475,
+    "output_per_1m_tokens": 4.425,
+    "cached_input_per_1m_tokens": 0.295
+   },
+   "url": "https://oceantoken.ai/models/qwen/qwen3.7-max"
+  },
+  {
+   "id": "qwen/qwen3.7-plus",
+   "publisher": "qwen",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 983616,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-06-03",
+   "pricing": {
+    "input_per_1m_tokens": 0.4,
+    "output_per_1m_tokens": 1.6,
+    "cached_input_per_1m_tokens": 0.08
+   },
+   "url": "https://oceantoken.ai/models/qwen/qwen3.7-plus"
+  },
+  {
+   "id": "qwen/qwen3.8-2.4t-a95b",
+   "publisher": "qwen",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 900000,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema"
+   ],
+   "added": "2026-08-12",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 6.0,
+    "cached_input_per_1m_tokens": 0.25
+   },
+   "url": "https://oceantoken.ai/models/qwen/qwen3.8-2.4t-a95b"
+  },
+  {
+   "id": "qwen/qwen3.8-27b",
+   "publisher": "qwen",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1024000,
+   "max_output_tokens": 235929,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-08-14",
+   "pricing": {
+    "input_per_1m_tokens": 0.425,
+    "output_per_1m_tokens": 2.55,
+    "cached_input_per_1m_tokens": 0.085
+   },
+   "url": "https://oceantoken.ai/models/qwen/qwen3.8-27b"
+  },
+  {
+   "id": "qwen/qwen3.8-flash",
+   "publisher": "qwen",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 983616,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-08-26",
+   "pricing": {
+    "input_per_1m_tokens": 0.15,
+    "output_per_1m_tokens": 0.47,
+    "cached_input_per_1m_tokens": 0.016
+   },
+   "url": "https://oceantoken.ai/models/qwen/qwen3.8-flash"
+  },
+  {
+   "id": "qwen/qwen3.8-max-0902",
+   "publisher": "qwen",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 983616,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-03",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 6.0,
+    "cached_input_per_1m_tokens": 0.25
+   },
+   "url": "https://oceantoken.ai/models/qwen/qwen3.8-max-0902"
+  },
+  {
+   "id": "qwen/qwen3.8-max-prime",
+   "publisher": "qwen",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 983616,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-23",
+   "pricing": {
+    "input_per_1m_tokens": 4.0,
+    "output_per_1m_tokens": 12.0,
+    "cached_input_per_1m_tokens": 0.5
+   },
+   "url": "https://oceantoken.ai/models/qwen/qwen3.8-max-prime"
+  },
+  {
+   "id": "qwen/qwen3.8-omni-flash",
+   "publisher": "qwen",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 983616,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text",
+    "image",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-21",
+   "pricing": {
+    "input_per_1m_tokens": 0.15,
+    "output_per_1m_tokens": 0.47,
+    "cached_input_per_1m_tokens": 0.016
+   },
+   "url": "https://oceantoken.ai/models/qwen/qwen3.8-omni-flash"
+  },
+  {
+   "id": "qwen/qwen4-max",
+   "publisher": "qwen",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-11-16",
+   "pricing": {
+    "input_per_1m_tokens": 1.5,
+    "output_per_1m_tokens": 4.5,
+    "cached_input_per_1m_tokens": 0.075
+   },
+   "url": "https://oceantoken.ai/models/qwen/qwen4-max"
+  },
+  {
+   "id": "rekaai/reka-edge",
+   "publisher": "rekaai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 16384,
+   "max_output_tokens": 14745,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-03-20",
+   "pricing": {
+    "input_per_1m_tokens": 0.1,
+    "output_per_1m_tokens": 0.1
+   },
+   "url": "https://oceantoken.ai/models/rekaai/reka-edge"
+  },
+  {
+   "id": "rekaai/reka-flash-3",
+   "publisher": "rekaai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 65536,
+   "max_output_tokens": 58982,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "reasoning",
+    "response_schema"
+   ],
+   "knowledge_cutoff": "2025-01-31",
+   "added": "2025-03-12",
+   "pricing": {
+    "input_per_1m_tokens": 0.1,
+    "output_per_1m_tokens": 0.2
+   },
+   "url": "https://oceantoken.ai/models/rekaai/reka-flash-3"
+  },
+  {
+   "id": "relace/relace-apply-3",
+   "publisher": "relace",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 256000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "added": "2025-09-26",
+   "pricing": {
+    "input_per_1m_tokens": 0.85,
+    "output_per_1m_tokens": 1.25
+   },
+   "url": "https://oceantoken.ai/models/relace/relace-apply-3"
+  },
+  {
+   "id": "relace/relace-search",
+   "publisher": "relace",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 256000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode"
+   ],
+   "added": "2025-12-08",
+   "pricing": {
+    "input_per_1m_tokens": 1.0,
+    "output_per_1m_tokens": 3.0
+   },
+   "url": "https://oceantoken.ai/models/relace/relace-search"
+  },
+  {
+   "id": "sakana/fugu-max",
+   "publisher": "sakana",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-11",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 6.0,
+    "cached_input_per_1m_tokens": 0.25
+   },
+   "url": "https://oceantoken.ai/models/sakana/fugu-max"
+  },
+  {
+   "id": "sakana/fugu-ultra-v2",
+   "publisher": "sakana",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "knowledge_cutoff": "2026-08-28",
+   "added": "2026-09-11",
+   "pricing": {
+    "input_per_1m_tokens": 5.0,
+    "output_per_1m_tokens": 30.0,
+    "cached_input_per_1m_tokens": 0.5
+   },
+   "url": "https://oceantoken.ai/models/sakana/fugu-ultra-v2"
+  },
+  {
+   "id": "scaledown/extract",
+   "publisher": "scaledown",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 900000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "vision"
+   ],
+   "added": "2026-10-13",
+   "pricing": {
+    "input_per_1m_tokens": 0.05
+   },
+   "url": "https://oceantoken.ai/models/scaledown/extract"
+  },
+  {
+   "id": "stepfun/step-3.7-flash",
+   "publisher": "stepfun",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 256000,
+   "max_output_tokens": 230400,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-05-28",
+   "pricing": {
+    "input_per_1m_tokens": 0.2,
+    "output_per_1m_tokens": 1.15,
+    "cached_input_per_1m_tokens": 0.04
+   },
+   "url": "https://oceantoken.ai/models/stepfun/step-3.7-flash"
+  },
+  {
+   "id": "stepfun/step-5",
+   "publisher": "stepfun",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 943718,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-11-30",
+   "pricing": {
+    "input_per_1m_tokens": 1.0,
+    "output_per_1m_tokens": 2.7,
+    "cached_input_per_1m_tokens": 0.1
+   },
+   "url": "https://oceantoken.ai/models/stepfun/step-5"
+  },
+  {
+   "id": "tencent/hy-mt2-1.8b",
+   "publisher": "tencent",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 8192,
+   "max_output_tokens": 4096,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "added": "2026-08-20",
+   "pricing": {
+    "input_per_1m_tokens": 0.044,
+    "output_per_1m_tokens": 0.177
+   },
+   "url": "https://oceantoken.ai/models/tencent/hy-mt2-1.8b"
+  },
+  {
+   "id": "tencent/hy-mt2-30b-a3b",
+   "publisher": "tencent",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 8192,
+   "max_output_tokens": 4096,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "json_mode",
+    "response_schema"
+   ],
+   "added": "2026-08-20",
+   "pricing": {
+    "input_per_1m_tokens": 0.074,
+    "output_per_1m_tokens": 0.295
+   },
+   "url": "https://oceantoken.ai/models/tencent/hy-mt2-30b-a3b"
+  },
+  {
+   "id": "tencent/hy-mt2-7b",
+   "publisher": "tencent",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 8192,
+   "max_output_tokens": 4096,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "json_mode",
+    "response_schema"
+   ],
+   "added": "2026-08-19",
+   "pricing": {
+    "input_per_1m_tokens": 0.074,
+    "output_per_1m_tokens": 0.295
+   },
+   "url": "https://oceantoken.ai/models/tencent/hy-mt2-7b"
+  },
+  {
+   "id": "tencent/hy4",
+   "publisher": "tencent",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 65536,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-11-04",
+   "pricing": {
+    "input_per_1m_tokens": 0.834,
+    "output_per_1m_tokens": 2.501,
+    "cached_input_per_1m_tokens": 0.042
+   },
+   "url": "https://oceantoken.ai/models/tencent/hy4"
+  },
+  {
+   "id": "thinkingmachines/inkling",
+   "publisher": "thinkingmachines",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 524288,
+   "max_output_tokens": 471859,
+   "input_modalities": [
+    "text",
+    "image",
+    "audio"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "prompt_caching",
+    "reasoning",
+    "vision"
+   ],
+   "added": "2026-07-17",
+   "pricing": {
+    "input_per_1m_tokens": 1.0,
+    "output_per_1m_tokens": 4.05,
+    "cached_input_per_1m_tokens": 0.17
+   },
+   "url": "https://oceantoken.ai/models/thinkingmachines/inkling"
+  },
+  {
+   "id": "upstage/solar-mini4",
+   "publisher": "upstage",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 524288,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "prompt_caching",
+    "reasoning"
+   ],
+   "added": "2026-09-23",
+   "retires": "2026-12-03",
+   "pricing": {
+    "input_per_1m_tokens": 0.1,
+    "output_per_1m_tokens": 0.4,
+    "cached_input_per_1m_tokens": 0.01
+   },
+   "url": "https://oceantoken.ai/models/upstage/solar-mini4"
+  },
+  {
+   "id": "upstage/solar-pro4",
+   "publisher": "upstage",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 524288,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema"
+   ],
+   "added": "2026-08-10",
+   "pricing": {
+    "input_per_1m_tokens": 0.3,
+    "output_per_1m_tokens": 1.2,
+    "cached_input_per_1m_tokens": 0.06
+   },
+   "url": "https://oceantoken.ai/models/upstage/solar-pro4"
+  },
+  {
+   "id": "x-ai/grok-4.20",
+   "publisher": "x-ai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 2000000,
+   "max_output_tokens": 1800000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "knowledge_cutoff": "2025-09-01",
+   "added": "2026-03-31",
+   "pricing": {
+    "input_per_1m_tokens": 1.25,
+    "output_per_1m_tokens": 2.5,
+    "cached_input_per_1m_tokens": 0.2
+   },
+   "url": "https://oceantoken.ai/models/x-ai/grok-4.20"
+  },
+  {
+   "id": "x-ai/grok-4.20-multi-agent",
+   "publisher": "x-ai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 2000000,
+   "max_output_tokens": 1800000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "knowledge_cutoff": "2025-09-01",
+   "added": "2026-03-31",
+   "pricing": {
+    "input_per_1m_tokens": 1.25,
+    "output_per_1m_tokens": 2.5,
+    "cached_input_per_1m_tokens": 0.2
+   },
+   "url": "https://oceantoken.ai/models/x-ai/grok-4.20-multi-agent"
+  },
+  {
+   "id": "x-ai/grok-4.3",
+   "publisher": "x-ai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 900000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-04-30",
+   "pricing": {
+    "input_per_1m_tokens": 1.25,
+    "output_per_1m_tokens": 2.5,
+    "cached_input_per_1m_tokens": 0.2
+   },
+   "url": "https://oceantoken.ai/models/x-ai/grok-4.3"
+  },
+  {
+   "id": "x-ai/grok-4.5",
+   "publisher": "x-ai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 500000,
+   "max_output_tokens": 450000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-07-08",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 6.0,
+    "cached_input_per_1m_tokens": 0.3
+   },
+   "url": "https://oceantoken.ai/models/x-ai/grok-4.5"
+  },
+  {
+   "id": "x-ai/grok-4.6",
+   "publisher": "x-ai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 500000,
+   "max_output_tokens": 450000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-08-12",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 6.0,
+    "cached_input_per_1m_tokens": 0.5
+   },
+   "url": "https://oceantoken.ai/models/x-ai/grok-4.6"
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "publisher": "x-ai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 500000,
+   "max_output_tokens": 450000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-21",
+   "pricing": {
+    "input_per_1m_tokens": 2.0,
+    "output_per_1m_tokens": 6.0,
+    "cached_input_per_1m_tokens": 0.5
+   },
+   "url": "https://oceantoken.ai/models/x-ai/grok-4.7"
+  },
+  {
+   "id": "xiaomi/mimo-v2.6-flash",
+   "publisher": "xiaomi",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text",
+    "image",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-21",
+   "pricing": {
+    "input_per_1m_tokens": 0.14,
+    "output_per_1m_tokens": 0.28,
+    "cached_input_per_1m_tokens": 0.0028
+   },
+   "url": "https://oceantoken.ai/models/xiaomi/mimo-v2.6-flash"
+  },
+  {
+   "id": "xiaomi/mimo-v2.6-pro",
+   "publisher": "xiaomi",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text",
+    "image",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-21",
+   "pricing": {
+    "input_per_1m_tokens": 0.435,
+    "output_per_1m_tokens": 0.87,
+    "cached_input_per_1m_tokens": 0.0036
+   },
+   "url": "https://oceantoken.ai/models/xiaomi/mimo-v2.6-pro"
+  },
+  {
+   "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
+   "publisher": "xiaomi",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text",
+    "image",
+    "audio",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-21",
+   "pricing": {
+    "input_per_1m_tokens": 4.35,
+    "output_per_1m_tokens": 8.7,
+    "cached_input_per_1m_tokens": 0.036
+   },
+   "url": "https://oceantoken.ai/models/xiaomi/mimo-v2.6-pro-ultraspeed"
+  },
+  {
+   "id": "z-ai/glm-4.6",
+   "publisher": "z-ai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 202752,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema"
+   ],
+   "knowledge_cutoff": "2025-03-31",
+   "added": "2025-09-30",
+   "pricing": {
+    "input_per_1m_tokens": 0.6,
+    "output_per_1m_tokens": 2.2,
+    "cached_input_per_1m_tokens": 0.11
+   },
+   "url": "https://oceantoken.ai/models/z-ai/glm-4.6"
+  },
+  {
+   "id": "z-ai/glm-4.7",
+   "publisher": "z-ai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 202752,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text",
+    "image"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2025-12-22",
+   "pricing": {
+    "input_per_1m_tokens": 0.6,
+    "output_per_1m_tokens": 2.2,
+    "cached_input_per_1m_tokens": 0.11
+   },
+   "url": "https://oceantoken.ai/models/z-ai/glm-4.7"
+  },
+  {
+   "id": "z-ai/glm-5",
+   "publisher": "z-ai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 204800,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema"
+   ],
+   "added": "2026-02-11",
+   "pricing": {
+    "input_per_1m_tokens": 1.0,
+    "output_per_1m_tokens": 3.2,
+    "cached_input_per_1m_tokens": 0.2
+   },
+   "url": "https://oceantoken.ai/models/z-ai/glm-5"
+  },
+  {
+   "id": "z-ai/glm-5-turbo",
+   "publisher": "z-ai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 202752,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning"
+   ],
+   "added": "2026-03-15",
+   "pricing": {
+    "input_per_1m_tokens": 1.2,
+    "output_per_1m_tokens": 4.0,
+    "cached_input_per_1m_tokens": 0.24
+   },
+   "url": "https://oceantoken.ai/models/z-ai/glm-5-turbo"
+  },
+  {
+   "id": "z-ai/glm-5.1",
+   "publisher": "z-ai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 202752,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema"
+   ],
+   "added": "2026-04-07",
+   "pricing": {
+    "input_per_1m_tokens": 1.4,
+    "output_per_1m_tokens": 4.4,
+    "cached_input_per_1m_tokens": 0.26
+   },
+   "url": "https://oceantoken.ai/models/z-ai/glm-5.1"
+  },
+  {
+   "id": "z-ai/glm-5.2",
+   "publisher": "z-ai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 943718,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema"
+   ],
+   "added": "2026-06-16",
+   "pricing": {
+    "input_per_1m_tokens": 1.4,
+    "output_per_1m_tokens": 4.4,
+    "cached_input_per_1m_tokens": 0.26
+   },
+   "url": "https://oceantoken.ai/models/z-ai/glm-5.2"
+  },
+  {
+   "id": "z-ai/glm-5.3",
+   "publisher": "z-ai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 943718,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema"
+   ],
+   "added": "2026-08-18",
+   "pricing": {
+    "input_per_1m_tokens": 1.4,
+    "output_per_1m_tokens": 4.4,
+    "cached_input_per_1m_tokens": 0.26
+   },
+   "url": "https://oceantoken.ai/models/z-ai/glm-5.3"
+  },
+  {
+   "id": "z-ai/glm-5.3-flash",
+   "publisher": "z-ai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-08-26",
+   "pricing": {
+    "input_per_1m_tokens": 0.15,
+    "output_per_1m_tokens": 0.5,
+    "cached_input_per_1m_tokens": 0.03
+   },
+   "url": "https://oceantoken.ai/models/z-ai/glm-5.3-flash"
+  },
+  {
+   "id": "z-ai/glm-5.3-flashx",
+   "publisher": "z-ai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-09-18",
+   "pricing": {
+    "input_per_1m_tokens": 0.37,
+    "output_per_1m_tokens": 1.25,
+    "cached_input_per_1m_tokens": 0.075
+   },
+   "url": "https://oceantoken.ai/models/z-ai/glm-5.3-flashx"
+  },
+  {
+   "id": "z-ai/glm-5v-turbo",
+   "publisher": "z-ai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 202752,
+   "max_output_tokens": 131072,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "vision"
+   ],
+   "added": "2026-04-01",
+   "pricing": {
+    "input_per_1m_tokens": 1.2,
+    "output_per_1m_tokens": 4.0,
+    "cached_input_per_1m_tokens": 0.24
+   },
+   "url": "https://oceantoken.ai/models/z-ai/glm-5v-turbo"
+  }
+ ]
+}
