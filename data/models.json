@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-05",
+ "as_of": "2026-12-06",
  "source": "https://oceantoken.ai/models",
  "license": "CC-BY-4.0",
  "models": [
@@ -1927,6 +1927,36 @@
    "url": "https://oceantoken.ai/models/minimax/minimax-m3.1-flash"
   },
   {
+   "id": "minimax/minimax-m4",
+   "publisher": "minimax",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1000000,
+   "max_output_tokens": 524288,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "vision"
+   ],
+   "added": "2026-12-04",
+   "pricing": {
+    "input_per_1m_tokens": 0.8,
+    "output_per_1m_tokens": 3.1,
+    "cached_input_per_1m_tokens": 0.05
+   },
+   "url": "https://oceantoken.ai/models/minimax/minimax-m4"
+  },
+  {
    "id": "mistralai/codestral-2508",
    "publisher": "mistralai",
    "type": "chat",
@@ -1954,34 +1984,6 @@
     "cached_input_per_1m_tokens": 0.03
    },
    "url": "https://oceantoken.ai/models/mistralai/codestral-2508"
-  },
-  {
-   "id": "mistralai/devstral-2512",
-   "publisher": "mistralai",
-   "type": "chat",
-   "price_basis": "official",
-   "context_window": 262144,
-   "max_output_tokens": 209715,
-   "input_modalities": [
-    "text",
-    "file"
-   ],
-   "output_modalities": [
-    "text"
-   ],
-   "capabilities": [
-    "function_calling",
-    "json_mode",
-    "prompt_caching",
-    "response_schema"
-   ],
-   "added": "2025-12-09",
-   "pricing": {
-    "input_per_1m_tokens": 0.4,
-    "output_per_1m_tokens": 2.0,
-    "cached_input_per_1m_tokens": 0.04
-   },
-   "url": "https://oceantoken.ai/models/mistralai/devstral-2512"
   },
   {
    "id": "mistralai/ministral-14b-2512",
@@ -2069,35 +2071,6 @@
     "cached_input_per_1m_tokens": 0.015
    },
    "url": "https://oceantoken.ai/models/mistralai/ministral-8b-2512"
-  },
-  {
-   "id": "mistralai/mistral-large-2407",
-   "publisher": "mistralai",
-   "type": "chat",
-   "price_basis": "official",
-   "context_window": 131072,
-   "max_output_tokens": 104857,
-   "input_modalities": [
-    "text",
-    "file"
-   ],
-   "output_modalities": [
-    "text"
-   ],
-   "capabilities": [
-    "function_calling",
-    "json_mode",
-    "prompt_caching",
-    "response_schema"
-   ],
-   "knowledge_cutoff": "2024-03-31",
-   "added": "2024-11-19",
-   "pricing": {
-    "input_per_1m_tokens": 2.0,
-    "output_per_1m_tokens": 6.0,
-    "cached_input_per_1m_tokens": 0.2
-   },
-   "url": "https://oceantoken.ai/models/mistralai/mistral-large-2407"
   },
   {
    "id": "mistralai/mistral-large-2512",
@@ -2197,19 +2170,15 @@
    "context_window": 32768,
    "max_output_tokens": 26214,
    "input_modalities": [
-    "text",
-    "file"
+    "text"
    ],
    "output_modalities": [
     "text"
    ],
    "capabilities": [
     "function_calling",
-    "json_mode",
-    "prompt_caching",
-    "response_schema"
+    "prompt_caching"
    ],
-   "knowledge_cutoff": "2024-09-30",
    "added": "2025-02-17",
    "pricing": {
     "input_per_1m_tokens": 0.2,
@@ -2247,32 +2216,6 @@
     "cached_input_per_1m_tokens": 0.015
    },
    "url": "https://oceantoken.ai/models/mistralai/mistral-small-2603"
-  },
-  {
-   "id": "moonshotai/kimi-k2-thinking",
-   "publisher": "moonshotai",
-   "type": "chat",
-   "price_basis": "official",
-   "context_window": 262144,
-   "max_output_tokens": 98304,
-   "input_modalities": [
-    "text"
-   ],
-   "output_modalities": [
-    "text"
-   ],
-   "capabilities": [
-    "function_calling",
-    "prompt_caching",
-    "reasoning"
-   ],
-   "added": "2025-11-06",
-   "pricing": {
-    "input_per_1m_tokens": 0.6,
-    "output_per_1m_tokens": 2.5,
-    "cached_input_per_1m_tokens": 0.15
-   },
-   "url": "https://oceantoken.ai/models/moonshotai/kimi-k2-thinking"
   },
   {
    "id": "moonshotai/kimi-k2.5",
@@ -5266,6 +5209,37 @@
     "cached_input_per_1m_tokens": 0.075
    },
    "url": "https://oceantoken.ai/models/z-ai/glm-5.3-flashx"
+  },
+  {
+   "id": "z-ai/glm-5.4",
+   "publisher": "z-ai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 943718,
+   "input_modalities": [
+    "text",
+    "image",
+    "video"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-12-04",
+   "pricing": {
+    "input_per_1m_tokens": 1.4,
+    "output_per_1m_tokens": 4.4,
+    "cached_input_per_1m_tokens": 0.26
+   },
+   "url": "https://oceantoken.ai/models/z-ai/glm-5.4"
   },
   {
    "id": "z-ai/glm-5v-turbo",
