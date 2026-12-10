@@ -19,7 +19,7 @@ so you can compare models, budget a project, or feed real numbers to your own to
 ## Quick look
 
 <!-- AUTO:START -->
-_Last updated: **2026-12-09** (UTC). 178 models in `data/models.json`._
+_Last updated: **2026-12-10** (UTC). 178 models in `data/models.json`._
 
 ### Language models from the leading labs (USD per 1M tokens, publisher list price)
 

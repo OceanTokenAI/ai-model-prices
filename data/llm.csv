@@ -145,7 +145,7 @@ tencent/hy-mt2-1.8b,tencent,official,0.044,,0.177,,8192,https://oceantoken.ai/mo
 tencent/hy-mt2-30b-a3b,tencent,official,0.074,,0.295,,8192,https://oceantoken.ai/models/tencent/hy-mt2-30b-a3b
 tencent/hy-mt2-7b,tencent,official,0.074,,0.295,,8192,https://oceantoken.ai/models/tencent/hy-mt2-7b
 tencent/hy4,tencent,official,0.834,0.042,2.501,,1048576,https://oceantoken.ai/models/tencent/hy4
-thinkingmachines/inkling,thinkingmachines,official,1.0,0.17,4.05,,524288,https://oceantoken.ai/models/thinkingmachines/inkling
+thinkingmachines/inkling,thinkingmachines,official,1.0,0.17,4.05,,1048576,https://oceantoken.ai/models/thinkingmachines/inkling
 upstage/solar-mini4,upstage,official,0.1,0.01,0.4,,524288,https://oceantoken.ai/models/upstage/solar-mini4
 upstage/solar-pro4,upstage,official,0.3,0.06,1.2,,524288,https://oceantoken.ai/models/upstage/solar-pro4
 x-ai/grok-4.20,x-ai,official,1.25,0.2,2.5,,2000000,https://oceantoken.ai/models/x-ai/grok-4.20

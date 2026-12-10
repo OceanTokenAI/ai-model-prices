@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "source": "https://oceantoken.ai/models",
  "license": "CC-BY-4.0",
  "models": [
@@ -803,6 +803,9 @@
    "output_modalities": [
     "video"
    ],
+   "capabilities": [
+    "audio_output"
+   ],
    "added": "2026-04-15",
    "pricing": {
     "per_second_from": 0.070308,
@@ -845,6 +848,9 @@
    "output_modalities": [
     "video"
    ],
+   "capabilities": [
+    "audio_output"
+   ],
    "added": "2026-04-15",
    "pricing": {
     "per_second_from": 0.056246,
@@ -877,6 +883,9 @@
    "output_modalities": [
     "video"
    ],
+   "capabilities": [
+    "audio_output"
+   ],
    "added": "2026-08-12",
    "pricing": {
     "per_second_from": 0.035154,
@@ -908,6 +917,9 @@
    ],
    "output_modalities": [
     "video"
+   ],
+   "capabilities": [
+    "audio_output"
    ],
    "added": "2026-08-07",
    "pricing": {
@@ -945,6 +957,9 @@
    ],
    "output_modalities": [
     "video"
+   ],
+   "capabilities": [
+    "audio_output"
    ],
    "added": "2026-11-17",
    "pricing": {
@@ -4588,7 +4603,7 @@
    "publisher": "thinkingmachines",
    "type": "chat",
    "price_basis": "official",
-   "context_window": 524288,
+   "context_window": 1048576,
    "max_output_tokens": 471859,
    "input_modalities": [
     "text",
