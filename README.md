@@ -19,7 +19,7 @@ so you can compare models, budget a project, or feed real numbers to your own to
 ## Quick look
 
 <!-- AUTO:START -->
-_Last updated: **2026-12-10** (UTC). 178 models in `data/models.json`._
+_Last updated: **2026-12-11** (UTC). 178 models in `data/models.json`._
 
 ### Language models from the leading labs (USD per 1M tokens, publisher list price)
 
@@ -82,6 +82,9 @@ Every other model is in [`data/llm.csv`](data/llm.csv).
 | [openai/gpt-4.1-nano](https://oceantoken.ai/models/openai/gpt-4.1-nano) | $0.10 | $0.03 | $0.40 | 1,047,576 |
 | [openai/gpt-4o](https://oceantoken.ai/models/openai/gpt-4o) | $2.50 | $1.25 | $10.00 | 128,000 |
 | [openai/gpt-4o-2024-11-20](https://oceantoken.ai/models/openai/gpt-4o-2024-11-20) | $2.50 | $1.25 | $10.00 | 128,000 |
+| [openai/gpt-5](https://oceantoken.ai/models/openai/gpt-5) | $1.25 | $0.125 | $10.00 | 400,000 |
+| [openai/gpt-5-mini](https://oceantoken.ai/models/openai/gpt-5-mini) | $0.25 | $0.025 | $2.00 | 400,000 |
+| [openai/gpt-5-nano](https://oceantoken.ai/models/openai/gpt-5-nano) | $0.05 | $0.005 | $0.40 | 400,000 |
 | [openai/gpt-5.1](https://oceantoken.ai/models/openai/gpt-5.1) | $1.25 | $0.125 | $10.00 | 400,000 |
 | [openai/gpt-5.2](https://oceantoken.ai/models/openai/gpt-5.2) | $1.75 | $0.175 | $14.00 | 400,000 |
 | [openai/gpt-5.3-codex](https://oceantoken.ai/models/openai/gpt-5.3-codex) | $1.75 | $0.175 | $14.00 | 400,000 |

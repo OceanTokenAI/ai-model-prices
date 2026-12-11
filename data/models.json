@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "source": "https://oceantoken.ai/models",
  "license": "CC-BY-4.0",
  "models": [
@@ -2615,7 +2615,6 @@
    ],
    "knowledge_cutoff": "2024-09-30",
    "added": "2025-08-07",
-   "retires": "2026-12-11",
    "pricing": {
     "input_per_1m_tokens": 1.25,
     "output_per_1m_tokens": 10.0,
@@ -2629,7 +2628,7 @@
    "type": "chat",
    "price_basis": "official",
    "context_window": 400000,
-   "max_output_tokens": 128000,
+   "max_output_tokens": 360000,
    "input_modalities": [
     "text",
     "image",
@@ -2649,7 +2648,6 @@
    ],
    "knowledge_cutoff": "2024-05-31",
    "added": "2025-08-07",
-   "retires": "2026-12-11",
    "pricing": {
     "input_per_1m_tokens": 0.25,
     "output_per_1m_tokens": 2.0,
@@ -2663,7 +2661,7 @@
    "type": "chat",
    "price_basis": "official",
    "context_window": 400000,
-   "max_output_tokens": 128000,
+   "max_output_tokens": 360000,
    "input_modalities": [
     "text",
     "image",
@@ -2683,7 +2681,6 @@
    ],
    "knowledge_cutoff": "2024-05-31",
    "added": "2025-08-07",
-   "retires": "2026-12-11",
    "pricing": {
     "input_per_1m_tokens": 0.05,
     "output_per_1m_tokens": 0.4,
@@ -2696,25 +2693,21 @@
    "publisher": "openai",
    "type": "chat",
    "price_basis": "official",
-   "context_window": 400000,
+   "context_window": 272000,
    "max_output_tokens": 128000,
    "input_modalities": [
     "text",
-    "image",
-    "file"
+    "image"
    ],
    "output_modalities": [
     "text"
    ],
    "capabilities": [
     "function_calling",
-    "json_mode",
     "reasoning",
-    "response_schema",
     "vision",
     "web_search"
    ],
-   "knowledge_cutoff": "2024-09-30",
    "added": "2025-10-06",
    "retires": "2026-12-11",
    "pricing": {
@@ -4475,7 +4468,7 @@
    "type": "chat",
    "price_basis": "official",
    "context_window": 1048576,
-   "max_output_tokens": 943718,
+   "max_output_tokens": 64000,
    "input_modalities": [
     "text",
     "image",
