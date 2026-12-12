@@ -19,7 +19,7 @@ so you can compare models, budget a project, or feed real numbers to your own to
 ## Quick look
 
 <!-- AUTO:START -->
-_Last updated: **2026-12-11** (UTC). 178 models in `data/models.json`._
+_Last updated: **2026-12-12** (UTC). 178 models in `data/models.json`._
 
 ### Language models from the leading labs (USD per 1M tokens, publisher list price)
 
@@ -125,7 +125,7 @@ Every other model is in [`data/llm.csv`](data/llm.csv).
 | [qwen/qwen3.7-plus](https://oceantoken.ai/models/qwen/qwen3.7-plus) | $0.40 | $0.08 | $1.60 | 983,616 |
 | [qwen/qwen3.8-2.4t-a95b](https://oceantoken.ai/models/qwen/qwen3.8-2.4t-a95b) | $2.00 | $0.25 | $6.00 | 1,000,000 |
 | [qwen/qwen3.8-27b](https://oceantoken.ai/models/qwen/qwen3.8-27b) | $0.425 | $0.085 | $2.55 | 1,024,000 |
-| [qwen/qwen3.8-flash](https://oceantoken.ai/models/qwen/qwen3.8-flash) | $0.15 | $0.016 | $0.47 | 983,616 |
+| [qwen/qwen3.8-flash](https://oceantoken.ai/models/qwen/qwen3.8-flash) | $0.15 | $0.0186 | $0.5071 | 983,616 |
 | [qwen/qwen3.8-max-0902](https://oceantoken.ai/models/qwen/qwen3.8-max-0902) | $2.00 | $0.25 | $6.00 | 983,616 |
 | [qwen/qwen3.8-max-prime](https://oceantoken.ai/models/qwen/qwen3.8-max-prime) | $4.00 | $0.50 | $12.00 | 983,616 |
 | [qwen/qwen3.8-omni-flash](https://oceantoken.ai/models/qwen/qwen3.8-omni-flash) | $0.15 | $0.016 | $0.47 | 983,616 |

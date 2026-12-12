@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-11",
+ "as_of": "2026-12-12",
  "source": "https://oceantoken.ai/models",
  "license": "CC-BY-4.0",
  "models": [
@@ -4120,8 +4120,8 @@
    "added": "2026-08-26",
    "pricing": {
     "input_per_1m_tokens": 0.15,
-    "output_per_1m_tokens": 0.47,
-    "cached_input_per_1m_tokens": 0.016
+    "output_per_1m_tokens": 0.507078,
+    "cached_input_per_1m_tokens": 0.018584
    },
    "url": "https://oceantoken.ai/models/qwen/qwen3.8-flash"
   },
@@ -4597,7 +4597,7 @@
    "type": "chat",
    "price_basis": "official",
    "context_window": 1048576,
-   "max_output_tokens": 471859,
+   "max_output_tokens": 262144,
    "input_modalities": [
     "text",
     "image",
