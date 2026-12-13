@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-12",
+ "as_of": "2026-12-13",
  "source": "https://oceantoken.ai/models",
  "license": "CC-BY-4.0",
  "models": [
@@ -2359,7 +2359,7 @@
    "type": "chat",
    "price_basis": "official",
    "context_window": 1048576,
-   "max_output_tokens": 943718,
+   "max_output_tokens": 693000,
    "input_modalities": [
     "text",
     "image",
@@ -3536,6 +3536,38 @@
     "cached_input_per_1m_tokens": 0.1
    },
    "url": "https://oceantoken.ai/models/openai/gpt-6.2-sol"
+  },
+  {
+   "id": "openai/gpt-6.3-astra",
+   "publisher": "openai",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1050000,
+   "max_output_tokens": 128000,
+   "input_modalities": [
+    "text",
+    "image",
+    "file",
+    "audio"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema",
+    "vision"
+   ],
+   "added": "2026-12-11",
+   "pricing": {
+    "input_per_1m_tokens": 8.0,
+    "output_per_1m_tokens": 40.0,
+    "cached_input_per_1m_tokens": 0.4
+   },
+   "url": "https://oceantoken.ai/models/openai/gpt-6.3-astra"
   },
   {
    "id": "openai/gpt-chat-latest",
@@ -5010,6 +5042,7 @@
     "vision"
    ],
    "added": "2025-12-22",
+   "retires": "2026-12-31",
    "pricing": {
     "input_per_1m_tokens": 0.6,
     "output_per_1m_tokens": 2.2,

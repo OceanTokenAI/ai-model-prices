@@ -107,6 +107,7 @@ openai/gpt-6.1-sol-pro,openai,official,2.0,0.1,10.0,,1050000,https://oceantoken.
 openai/gpt-6.1-terra,openai,official,1.0,0.05,5.0,,1050000,https://oceantoken.ai/models/openai/gpt-6.1-terra
 openai/gpt-6.2-astra,openai,official,8.0,0.4,40.0,,1050000,https://oceantoken.ai/models/openai/gpt-6.2-astra
 openai/gpt-6.2-sol,openai,official,2.0,0.1,10.0,,1050000,https://oceantoken.ai/models/openai/gpt-6.2-sol
+openai/gpt-6.3-astra,openai,official,8.0,0.4,40.0,,1050000,https://oceantoken.ai/models/openai/gpt-6.3-astra
 openai/gpt-chat-latest,openai,official,5.0,0.5,30.0,,400000,https://oceantoken.ai/models/openai/gpt-chat-latest
 perceptron/perceptron-mk1.5,perceptron,official,0.15,,1.5,,36864,https://oceantoken.ai/models/perceptron/perceptron-mk1.5
 perplexity/sonar,perplexity,official,1.0,,1.0,,127072,https://oceantoken.ai/models/perplexity/sonar

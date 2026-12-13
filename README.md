@@ -19,7 +19,7 @@ so you can compare models, budget a project, or feed real numbers to your own to
 ## Quick look
 
 <!-- AUTO:START -->
-_Last updated: **2026-12-12** (UTC). 178 models in `data/models.json`._
+_Last updated: **2026-12-13** (UTC). 179 models in `data/models.json`._
 
 ### Language models from the leading labs (USD per 1M tokens, publisher list price)
 
@@ -111,6 +111,7 @@ Every other model is in [`data/llm.csv`](data/llm.csv).
 | [openai/gpt-6.1-terra](https://oceantoken.ai/models/openai/gpt-6.1-terra) | $1.00 | $0.05 | $5.00 | 1,050,000 |
 | [openai/gpt-6.2-astra](https://oceantoken.ai/models/openai/gpt-6.2-astra) | $8.00 | $0.40 | $40.00 | 1,050,000 |
 | [openai/gpt-6.2-sol](https://oceantoken.ai/models/openai/gpt-6.2-sol) | $2.00 | $0.10 | $10.00 | 1,050,000 |
+| [openai/gpt-6.3-astra](https://oceantoken.ai/models/openai/gpt-6.3-astra) | $8.00 | $0.40 | $40.00 | 1,050,000 |
 | [openai/gpt-chat-latest](https://oceantoken.ai/models/openai/gpt-chat-latest) | $5.00 | $0.50 | $30.00 | 400,000 |
 | [qwen/qwen-plus](https://oceantoken.ai/models/qwen/qwen-plus) | $0.26 | $0.052 | $0.78 | 995,904 |
 | [qwen/qwen3-coder-flash](https://oceantoken.ai/models/qwen/qwen3-coder-flash) | $0.195 | $0.039 | $0.975 | 997,952 |
@@ -144,7 +145,6 @@ Every other model is in [`data/llm.csv`](data/llm.csv).
 | [xiaomi/mimo-v2.6-pro](https://oceantoken.ai/models/xiaomi/mimo-v2.6-pro) | $0.435 | $0.0036 | $0.87 | 1,048,576 |
 | [xiaomi/mimo-v2.6-pro-ultraspeed](https://oceantoken.ai/models/xiaomi/mimo-v2.6-pro-ultraspeed) | $4.35 | $0.036 | $8.70 | 1,048,576 |
 | [z-ai/glm-4.6](https://oceantoken.ai/models/z-ai/glm-4.6) | $0.60 | $0.11 | $2.20 | 202,752 |
-| [z-ai/glm-4.7](https://oceantoken.ai/models/z-ai/glm-4.7) | $0.60 | $0.11 | $2.20 | 202,752 |
 | [z-ai/glm-5](https://oceantoken.ai/models/z-ai/glm-5) | $1.00 | $0.20 | $3.20 | 204,800 |
 | [z-ai/glm-5-turbo](https://oceantoken.ai/models/z-ai/glm-5-turbo) | $1.20 | $0.24 | $4.00 | 202,752 |
 | [z-ai/glm-5.1](https://oceantoken.ai/models/z-ai/glm-5.1) | $1.40 | $0.26 | $4.40 | 202,752 |
