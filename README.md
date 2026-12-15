@@ -19,7 +19,7 @@ so you can compare models, budget a project, or feed real numbers to your own to
 ## Quick look
 
 <!-- AUTO:START -->
-_Last updated: **2026-12-13** (UTC). 179 models in `data/models.json`._
+_Last updated: **2026-12-15** (UTC). 179 models in `data/models.json`._
 
 ### Language models from the leading labs (USD per 1M tokens, publisher list price)
 
@@ -67,7 +67,6 @@ Every other model is in [`data/llm.csv`](data/llm.csv).
 | [mistralai/ministral-14b-2512](https://oceantoken.ai/models/mistralai/ministral-14b-2512) | $0.20 | $0.02 | $0.20 | 262,144 |
 | [mistralai/ministral-3b-2512](https://oceantoken.ai/models/mistralai/ministral-3b-2512) | $0.10 | $0.01 | $0.10 | 131,072 |
 | [mistralai/ministral-8b-2512](https://oceantoken.ai/models/mistralai/ministral-8b-2512) | $0.15 | $0.015 | $0.15 | 262,144 |
-| [mistralai/mistral-large-2512](https://oceantoken.ai/models/mistralai/mistral-large-2512) | $0.50 | $0.05 | $1.50 | 262,144 |
 | [mistralai/mistral-large-4-0](https://oceantoken.ai/models/mistralai/mistral-large-4-0) | $0.70 | $0.07 | $2.10 | 1,048,576 |
 | [mistralai/mistral-medium-3-5](https://oceantoken.ai/models/mistralai/mistral-medium-3-5) | $1.50 | — | $7.50 | 262,144 |
 | [mistralai/mistral-saba](https://oceantoken.ai/models/mistralai/mistral-saba) | $0.20 | $0.02 | $0.60 | 32,768 |

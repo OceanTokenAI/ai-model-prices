@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-13",
+ "as_of": "2026-12-15",
  "source": "https://oceantoken.ai/models",
  "license": "CC-BY-4.0",
  "models": [
@@ -1211,7 +1211,7 @@
    "type": "chat",
    "price_basis": "official",
    "context_window": 1048576,
-   "max_output_tokens": 393216,
+   "max_output_tokens": 384000,
    "input_modalities": [
     "text",
     "image"
@@ -2111,6 +2111,7 @@
     "vision"
    ],
    "added": "2025-12-01",
+   "retires": "2027-04-30",
    "pricing": {
     "input_per_1m_tokens": 0.5,
     "output_per_1m_tokens": 1.5,
@@ -2359,7 +2360,7 @@
    "type": "chat",
    "price_basis": "official",
    "context_window": 1048576,
-   "max_output_tokens": 693000,
+   "max_output_tokens": 943718,
    "input_modalities": [
     "text",
     "image",
@@ -3898,7 +3899,7 @@
    "type": "chat",
    "price_basis": "official",
    "context_window": 258048,
-   "max_output_tokens": 65536,
+   "max_output_tokens": 81920,
    "input_modalities": [
     "text",
     "image",
