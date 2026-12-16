@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "source": "https://oceantoken.ai/models",
  "license": "CC-BY-4.0",
  "models": [
@@ -416,6 +416,7 @@
    ],
    "knowledge_cutoff": "2025-01-31",
    "added": "2025-08-05",
+   "retires": "2027-01-08",
    "pricing": {
     "input_per_1m_tokens": 15.0,
     "output_per_1m_tokens": 75.0,
@@ -1211,7 +1212,7 @@
    "type": "chat",
    "price_basis": "official",
    "context_window": 1048576,
-   "max_output_tokens": 384000,
+   "max_output_tokens": 943718,
    "input_modalities": [
     "text",
     "image"
@@ -2490,6 +2491,7 @@
    ],
    "knowledge_cutoff": "2024-06-30",
    "added": "2025-04-14",
+   "retires": "2027-01-14",
    "pricing": {
     "input_per_1m_tokens": 0.4,
     "output_per_1m_tokens": 1.6,
@@ -2616,6 +2618,7 @@
    ],
    "knowledge_cutoff": "2024-09-30",
    "added": "2025-08-07",
+   "retires": "2027-02-09",
    "pricing": {
     "input_per_1m_tokens": 1.25,
     "output_per_1m_tokens": 10.0,
@@ -2682,6 +2685,7 @@
    ],
    "knowledge_cutoff": "2024-05-31",
    "added": "2025-08-07",
+   "retires": "2027-02-09",
    "pricing": {
     "input_per_1m_tokens": 0.05,
     "output_per_1m_tokens": 0.4,
@@ -5043,7 +5047,6 @@
     "vision"
    ],
    "added": "2025-12-22",
-   "retires": "2026-12-31",
    "pricing": {
     "input_per_1m_tokens": 0.6,
     "output_per_1m_tokens": 2.2,

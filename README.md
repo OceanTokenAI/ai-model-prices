@@ -19,7 +19,7 @@ so you can compare models, budget a project, or feed real numbers to your own to
 ## Quick look
 
 <!-- AUTO:START -->
-_Last updated: **2026-12-15** (UTC). 179 models in `data/models.json`._
+_Last updated: **2026-12-16** (UTC). 179 models in `data/models.json`._
 
 ### Language models from the leading labs (USD per 1M tokens, publisher list price)
 
@@ -32,7 +32,6 @@ Every other model is in [`data/llm.csv`](data/llm.csv).
 | [anthropic/claude-fable-5.2](https://oceantoken.ai/models/anthropic/claude-fable-5.2) | $8.00 | $0.20 | $40.00 | 1,000,000 |
 | [anthropic/claude-haiku-4.5](https://oceantoken.ai/models/anthropic/claude-haiku-4.5) | $1.00 | $0.10 | $5.00 | 200,000 |
 | [anthropic/claude-haiku-5.5](https://oceantoken.ai/models/anthropic/claude-haiku-5.5) | $0.10 | $0.01 | $0.50 | 1,000,000 |
-| [anthropic/claude-opus-4.1](https://oceantoken.ai/models/anthropic/claude-opus-4.1) | $15.00 | $1.50 | $75.00 | 200,000 |
 | [anthropic/claude-opus-4.5](https://oceantoken.ai/models/anthropic/claude-opus-4.5) | $5.00 | $0.50 | $25.00 | 200,000 |
 | [anthropic/claude-opus-4.6](https://oceantoken.ai/models/anthropic/claude-opus-4.6) | $5.00 | $0.50 | $25.00 | 1,000,000 |
 | [anthropic/claude-opus-4.7](https://oceantoken.ai/models/anthropic/claude-opus-4.7) | $5.00 | $0.50 | $25.00 | 1,000,000 |
@@ -77,13 +76,10 @@ Every other model is in [`data/llm.csv`](data/llm.csv).
 | [moonshotai/kimi-k3](https://oceantoken.ai/models/moonshotai/kimi-k3) | $3.00 | $0.30 | $15.00 | 1,048,576 |
 | [moonshotai/kimi-k3.1-pro](https://oceantoken.ai/models/moonshotai/kimi-k3.1-pro) | $2.00 | $0.20 | $10.00 | 1,048,576 |
 | [openai/gpt-4.1](https://oceantoken.ai/models/openai/gpt-4.1) | $2.00 | $0.50 | $8.00 | 1,047,576 |
-| [openai/gpt-4.1-mini](https://oceantoken.ai/models/openai/gpt-4.1-mini) | $0.40 | $0.10 | $1.60 | 1,047,576 |
 | [openai/gpt-4.1-nano](https://oceantoken.ai/models/openai/gpt-4.1-nano) | $0.10 | $0.03 | $0.40 | 1,047,576 |
 | [openai/gpt-4o](https://oceantoken.ai/models/openai/gpt-4o) | $2.50 | $1.25 | $10.00 | 128,000 |
 | [openai/gpt-4o-2024-11-20](https://oceantoken.ai/models/openai/gpt-4o-2024-11-20) | $2.50 | $1.25 | $10.00 | 128,000 |
-| [openai/gpt-5](https://oceantoken.ai/models/openai/gpt-5) | $1.25 | $0.125 | $10.00 | 400,000 |
 | [openai/gpt-5-mini](https://oceantoken.ai/models/openai/gpt-5-mini) | $0.25 | $0.025 | $2.00 | 400,000 |
-| [openai/gpt-5-nano](https://oceantoken.ai/models/openai/gpt-5-nano) | $0.05 | $0.005 | $0.40 | 400,000 |
 | [openai/gpt-5.1](https://oceantoken.ai/models/openai/gpt-5.1) | $1.25 | $0.125 | $10.00 | 400,000 |
 | [openai/gpt-5.2](https://oceantoken.ai/models/openai/gpt-5.2) | $1.75 | $0.175 | $14.00 | 400,000 |
 | [openai/gpt-5.3-codex](https://oceantoken.ai/models/openai/gpt-5.3-codex) | $1.75 | $0.175 | $14.00 | 400,000 |
@@ -144,6 +140,7 @@ Every other model is in [`data/llm.csv`](data/llm.csv).
 | [xiaomi/mimo-v2.6-pro](https://oceantoken.ai/models/xiaomi/mimo-v2.6-pro) | $0.435 | $0.0036 | $0.87 | 1,048,576 |
 | [xiaomi/mimo-v2.6-pro-ultraspeed](https://oceantoken.ai/models/xiaomi/mimo-v2.6-pro-ultraspeed) | $4.35 | $0.036 | $8.70 | 1,048,576 |
 | [z-ai/glm-4.6](https://oceantoken.ai/models/z-ai/glm-4.6) | $0.60 | $0.11 | $2.20 | 202,752 |
+| [z-ai/glm-4.7](https://oceantoken.ai/models/z-ai/glm-4.7) | $0.60 | $0.11 | $2.20 | 202,752 |
 | [z-ai/glm-5](https://oceantoken.ai/models/z-ai/glm-5) | $1.00 | $0.20 | $3.20 | 204,800 |
 | [z-ai/glm-5-turbo](https://oceantoken.ai/models/z-ai/glm-5-turbo) | $1.20 | $0.24 | $4.00 | 202,752 |
 | [z-ai/glm-5.1](https://oceantoken.ai/models/z-ai/glm-5.1) | $1.40 | $0.26 | $4.40 | 202,752 |
