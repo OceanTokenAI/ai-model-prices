@@ -1449,6 +1449,7 @@
     "audio"
    ],
    "added": "2026-04-24",
+   "retires": "2026-12-18",
    "pricing": {
     "input_per_1m_tokens": 1.0,
     "audio_output_per_1m_tokens": 20.0
