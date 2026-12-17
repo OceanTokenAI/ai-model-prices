@@ -133,6 +133,7 @@ qwen/qwen3.8-max-0902,qwen,official,2.0,0.25,6.0,,983616,https://oceantoken.ai/m
 qwen/qwen3.8-max-prime,qwen,official,4.0,0.5,12.0,,983616,https://oceantoken.ai/models/qwen/qwen3.8-max-prime
 qwen/qwen3.8-omni-flash,qwen,official,0.15,0.016,0.47,,983616,https://oceantoken.ai/models/qwen/qwen3.8-omni-flash
 qwen/qwen4-max,qwen,official,1.5,0.075,4.5,,1000000,https://oceantoken.ai/models/qwen/qwen4-max
+reflection/beam-1.0-501b-a23b,reflection,official,0.125,0.015,0.4,,1048576,https://oceantoken.ai/models/reflection/beam-1.0-501b-a23b
 rekaai/reka-edge,rekaai,official,0.1,,0.1,,16384,https://oceantoken.ai/models/rekaai/reka-edge
 rekaai/reka-flash-3,rekaai,official,0.1,,0.2,,65536,https://oceantoken.ai/models/rekaai/reka-flash-3
 relace/relace-apply-3,relace,official,0.85,,1.25,,256000,https://oceantoken.ai/models/relace/relace-apply-3

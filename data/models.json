@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "source": "https://oceantoken.ai/models",
  "license": "CC-BY-4.0",
  "models": [
@@ -1042,7 +1042,7 @@
    "type": "chat",
    "price_basis": "official",
    "context_window": 128000,
-   "max_output_tokens": 16384,
+   "max_output_tokens": 16000,
    "input_modalities": [
     "text"
    ],
@@ -3846,7 +3846,7 @@
    "type": "chat",
    "price_basis": "official",
    "context_window": 258048,
-   "max_output_tokens": 81920,
+   "max_output_tokens": 131072,
    "input_modalities": [
     "text",
     "image",
@@ -4289,6 +4289,35 @@
    "url": "https://oceantoken.ai/models/qwen/qwen4-max"
   },
   {
+   "id": "reflection/beam-1.0-501b-a23b",
+   "publisher": "reflection",
+   "type": "chat",
+   "price_basis": "official",
+   "context_window": 1048576,
+   "max_output_tokens": 943718,
+   "input_modalities": [
+    "text"
+   ],
+   "output_modalities": [
+    "text"
+   ],
+   "capabilities": [
+    "function_calling",
+    "json_mode",
+    "prompt_caching",
+    "reasoning",
+    "response_schema"
+   ],
+   "knowledge_cutoff": "2026-06-30",
+   "added": "2026-10-16",
+   "pricing": {
+    "input_per_1m_tokens": 0.125,
+    "output_per_1m_tokens": 0.4,
+    "cached_input_per_1m_tokens": 0.015
+   },
+   "url": "https://oceantoken.ai/models/reflection/beam-1.0-501b-a23b"
+  },
+  {
    "id": "rekaai/reka-edge",
    "publisher": "rekaai",
    "type": "chat",
@@ -4506,7 +4535,7 @@
    "type": "chat",
    "price_basis": "official",
    "context_window": 1048576,
-   "max_output_tokens": 64000,
+   "max_output_tokens": 943718,
    "input_modalities": [
     "text",
     "image",
