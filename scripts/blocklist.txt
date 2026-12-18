@@ -1,0 +1,4 @@
+# Models a person took out of the dataset; the daily run never adds them back.
+# One id a line. Delete a line to let the model back in.
+minimax/minimax-m4  # taken out 2026-12-04: no checked official price
+z-ai/glm-5.4        # taken out 2026-12-04: no checked official price
