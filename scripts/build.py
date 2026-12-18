@@ -114,8 +114,8 @@ def blocklist() -> set[str]:
 
 # A price is published as "official" only when it matches a checked source link (VERIFIED_LIST above, or
 # scripts/sources.json: {"<id>": {"url": "...", "checked": "YYYY-MM-DD", "pricing": {<field>: <value>, ...}}}).
-# Every other catalog price is published as "list_unverified" (the publisher's list price as our catalog
-# carries it, not yet checked against the publisher's own page), never as "official".
+# Every other catalog price is left out of the dataset until a person checks it and adds its source link.
+# To add a model: check the publisher's own price page, then add id, url, date and the checked prices to sources.json.
 SOURCES_FILE = Path(__file__).resolve().parent / "sources.json"
 UNVERIFIED = "list_unverified"
 
@@ -280,8 +280,8 @@ def record(m: dict) -> dict | None:
     if rec["price_basis"] != "official" and mid not in SOURCES:
         return None
     rec = with_source(rec, SOURCES.get(mid))
-    if rec["price_basis"] != "official" and mid in VERIFIED_LIST:
-        return None  # a checked list price that drifted: out until checked again (as before)
+    if rec["price_basis"] != "official":
+        return None  # official prices only: no checked source link, or the price drifted from it -> not published
     bad = [k for k in json.dumps(rec) .split('"') if DROP.search(k)]
     if bad:
         raise SystemExit(f"blocked key in output for {mid}: {bad[:3]}")
@@ -368,7 +368,7 @@ def fmt(v):
 
 
 def readme_tables(rows: list[dict], today: str) -> str:
-    llm = [r for r in rows if r["type"] == "chat" and r["price_basis"] in ("official", UNVERIFIED)
+    llm = [r for r in rows if r["type"] == "chat" and r["price_basis"] == "official"
            and r["publisher"] in LEADING and not r.get("retires")]
     llm.sort(key=lambda r: (r["publisher"], r["id"]))
     vid = [r for r in rows if r["type"] == "video_generation"]
@@ -376,8 +376,7 @@ def readme_tables(rows: list[dict], today: str) -> str:
     out = [f"_Last updated: **{today}** (UTC). {len(rows)} models in `data/models.json`._", "",
            "### Language models from the leading labs (USD per 1M tokens, publisher list price)", "",
            "Every other model is in [`data/llm.csv`](data/llm.csv). **Checked** links the publisher's own price page "
-           "for prices checked against it (`price_basis: official`); the rest are list prices not yet checked "
-           "(`price_basis: list_unverified`).", "",
+           "each price was checked against.", "",
            "| Model | Input | Cached input | Output | Context | Checked |", "|---|---:|---:|---:|---:|:---:|"]
     for r in llm:
         p = r["pricing"]
