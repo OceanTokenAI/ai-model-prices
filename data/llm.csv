@@ -128,7 +128,7 @@ qwen/qwen3.7-max,qwen,official,1.475,0.295,4.425,,983616,https://oceantoken.ai/m
 qwen/qwen3.7-plus,qwen,official,0.4,0.08,1.6,,983616,https://oceantoken.ai/models/qwen/qwen3.7-plus
 qwen/qwen3.8-2.4t-a95b,qwen,official,2.0,0.25,6.0,,1000000,https://oceantoken.ai/models/qwen/qwen3.8-2.4t-a95b
 qwen/qwen3.8-27b,qwen,official,0.425,0.085,2.55,,1024000,https://oceantoken.ai/models/qwen/qwen3.8-27b
-qwen/qwen3.8-flash,qwen,official,0.15,0.018584,0.507078,,983616,https://oceantoken.ai/models/qwen/qwen3.8-flash
+qwen/qwen3.8-flash,qwen,official,0.15,0.016,0.47,,983616,https://oceantoken.ai/models/qwen/qwen3.8-flash
 qwen/qwen3.8-max-0902,qwen,official,2.0,0.25,6.0,,983616,https://oceantoken.ai/models/qwen/qwen3.8-max-0902
 qwen/qwen3.8-max-prime,qwen,official,4.0,0.5,12.0,,983616,https://oceantoken.ai/models/qwen/qwen3.8-max-prime
 qwen/qwen3.8-omni-flash,qwen,official,0.15,0.016,0.47,,983616,https://oceantoken.ai/models/qwen/qwen3.8-omni-flash
