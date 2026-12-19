@@ -16,10 +16,25 @@ so you can compare models, budget a project, or feed real numbers to your own to
 - **Speech, transcription and embedding models**: per 1M tokens where the publisher's price has been checked.
 - **Every change is logged** in [CHANGES.md](CHANGES.md), and git history keeps every daily snapshot.
 
+## Files
+
+| File | What it is | Best for |
+|---|---|---|
+| [`data/prices.csv`](data/prices.csv) / [`data/prices.json`](data/prices.json) | One row per price point: `id, publisher, type, price, resolution, usd, unit, source_url, checked_on`. Every row links the publisher's own price page and the date it was checked. | Agents and programs: filter by `id` and `price`, no unit conversion needed. |
+| [`data/history.csv`](data/history.csv) | Every dated change: `date, id, event, field, old, new` (event = added, removed or changed). | "When did this price change, and from what to what?" |
+| [`data/models.json`](data/models.json) | The full record per model, including context window and link. | Apps that want one object per model. |
+| [`data/llm.csv`](data/llm.csv), [`data/video.csv`](data/video.csv), [`data/image.csv`](data/image.csv) | Wide tables by model type. | Spreadsheets. |
+
+Raw URLs are stable, so a script can read them directly, for example
+`https://raw.githubusercontent.com/OceanTokenAI/ai-model-prices/main/data/prices.csv`.
+
+**Only checked official prices are included.** A price is published only when every figure equals the
+publisher's own price page; anything we could not match, or that the page does not show, is left out.
+
 ## Quick look
 
 <!-- AUTO:START -->
-_Last updated: **2026-12-18** (UTC). 14 models in `data/models.json`._
+_Last updated: **2026-12-19** (UTC). 71 models in `data/models.json`._
 
 ### Language models from the leading labs (USD per 1M tokens, publisher list price)
 
@@ -27,17 +42,74 @@ Every other model is in [`data/llm.csv`](data/llm.csv). **Checked** links the pu
 
 | Model | Input | Cached input | Output | Context | Checked |
 |---|---:|---:|---:|---:|:---:|
+| [anthropic/claude-fable-5](https://oceantoken.ai/models/anthropic/claude-fable-5) | $10.00 | $1.00 | $50.00 | 1,000,000 | [yes](https://platform.claude.com/docs/en/about-claude/pricing) |
+| [anthropic/claude-fable-5.1](https://oceantoken.ai/models/anthropic/claude-fable-5.1) | $10.00 | $0.25 | $50.00 | 1,000,000 | [yes](https://platform.claude.com/docs/en/about-claude/pricing) |
+| [anthropic/claude-fable-5.2](https://oceantoken.ai/models/anthropic/claude-fable-5.2) | $8.00 | $0.20 | $40.00 | 1,000,000 | [yes](https://platform.claude.com/docs/en/about-claude/pricing) |
+| [anthropic/claude-haiku-4.5](https://oceantoken.ai/models/anthropic/claude-haiku-4.5) | $1.00 | $0.10 | $5.00 | 200,000 | [yes](https://platform.claude.com/docs/en/about-claude/pricing) |
+| [anthropic/claude-haiku-5.5](https://oceantoken.ai/models/anthropic/claude-haiku-5.5) | $0.10 | $0.01 | $0.50 | 1,000,000 | [yes](https://platform.claude.com/docs/en/about-claude/pricing) |
+| [anthropic/claude-opus-4.5](https://oceantoken.ai/models/anthropic/claude-opus-4.5) | $5.00 | $0.50 | $25.00 | 200,000 | [yes](https://platform.claude.com/docs/en/about-claude/pricing) |
+| [anthropic/claude-opus-4.6](https://oceantoken.ai/models/anthropic/claude-opus-4.6) | $5.00 | $0.50 | $25.00 | 1,000,000 | [yes](https://platform.claude.com/docs/en/about-claude/pricing) |
+| [anthropic/claude-opus-4.7](https://oceantoken.ai/models/anthropic/claude-opus-4.7) | $5.00 | $0.50 | $25.00 | 1,000,000 | [yes](https://platform.claude.com/docs/en/about-claude/pricing) |
+| [anthropic/claude-opus-4.8](https://oceantoken.ai/models/anthropic/claude-opus-4.8) | $5.00 | $0.50 | $25.00 | 1,000,000 | [yes](https://platform.claude.com/docs/en/about-claude/pricing) |
+| [anthropic/claude-opus-5](https://oceantoken.ai/models/anthropic/claude-opus-5) | $5.00 | $0.50 | $25.00 | 1,000,000 | [yes](https://platform.claude.com/docs/en/about-claude/pricing) |
+| [anthropic/claude-opus-5.5](https://oceantoken.ai/models/anthropic/claude-opus-5.5) | $4.00 | $0.20 | $20.00 | 1,000,000 | [yes](https://platform.claude.com/docs/en/about-claude/pricing) |
+| [anthropic/claude-sonnet-4.6](https://oceantoken.ai/models/anthropic/claude-sonnet-4.6) | $3.00 | $0.30 | $15.00 | 1,000,000 | [yes](https://platform.claude.com/docs/en/about-claude/pricing) |
+| [anthropic/claude-sonnet-5](https://oceantoken.ai/models/anthropic/claude-sonnet-5) | $2.00 | $0.20 | $10.00 | 1,000,000 | [yes](https://platform.claude.com/docs/en/about-claude/pricing) |
+| [anthropic/claude-sonnet-5.5](https://oceantoken.ai/models/anthropic/claude-sonnet-5.5) | $2.00 | $0.10 | $10.00 | 1,000,000 | [yes](https://platform.claude.com/docs/en/about-claude/pricing) |
+| [deepseek/deepseek-v4-pro](https://oceantoken.ai/models/deepseek/deepseek-v4-pro) | $1.32 | $0.044 | $3.96 | 1,048,576 | [yes](https://api-docs.deepseek.com/quick_start/pricing) |
 | [google/gemini-3-flash-preview](https://oceantoken.ai/models/google/gemini-3-flash-preview) | $0.50 | — | $3.00 | 1,048,576 | [yes](https://aistudio.google.com/docs/pricing) |
 | [google/gemini-3.1-flash-lite](https://oceantoken.ai/models/google/gemini-3.1-flash-lite) | $0.25 | — | $1.50 | 1,048,576 | [yes](https://aistudio.google.com/docs/pricing) |
 | [google/gemini-3.1-pro-preview](https://oceantoken.ai/models/google/gemini-3.1-pro-preview) | $2.00 | — | $12.00 | 1,048,576 | [yes](https://aistudio.google.com/docs/pricing) |
 | [google/gemini-3.1-pro-preview-customtools](https://oceantoken.ai/models/google/gemini-3.1-pro-preview-customtools) | $2.00 | — | $12.00 | 1,048,576 | [yes](https://aistudio.google.com/docs/pricing) |
 | [google/gemini-3.5-flash](https://oceantoken.ai/models/google/gemini-3.5-flash) | $1.50 | — | $9.00 | 1,048,576 | [yes](https://cloud.google.com/vertex-ai/generative-ai/pricing) |
 | [google/gemini-3.5-flash-lite](https://oceantoken.ai/models/google/gemini-3.5-flash-lite) | $0.30 | — | $2.50 | 1,048,576 | [yes](https://aistudio.google.com/docs/pricing) |
+| [minimax/minimax-m3](https://oceantoken.ai/models/minimax/minimax-m3) | $0.30 | $0.06 | $1.20 | 524,288 | [yes](https://platform.minimax.io/docs/guides/pricing) |
+| [minimax/minimax-m3.1-flash](https://oceantoken.ai/models/minimax/minimax-m3.1-flash) | $0.15 | $0.015 | $0.60 | 1,048,576 | [yes](https://platform.minimax.io/docs/guides/pricing) |
+| [mistralai/mistral-large-4-0](https://oceantoken.ai/models/mistralai/mistral-large-4-0) | $0.70 | $0.07 | $2.10 | 1,048,576 | [yes](https://docs.mistral.ai/inference/pricing) |
+| [moonshotai/kimi-k3](https://oceantoken.ai/models/moonshotai/kimi-k3) | $3.00 | $0.30 | $15.00 | 1,048,576 | [yes](https://platform.kimi.ai/docs/pricing/chat) |
+| [moonshotai/kimi-k3.1-pro](https://oceantoken.ai/models/moonshotai/kimi-k3.1-pro) | $2.00 | $0.20 | $10.00 | 1,048,576 | [yes](https://platform.kimi.ai/docs/pricing/chat) |
+| [openai/gpt-5.2](https://oceantoken.ai/models/openai/gpt-5.2) | $1.75 | $0.175 | $14.00 | 400,000 | [yes](https://developers.openai.com/api/docs/pricing) |
+| [openai/gpt-5.3-codex](https://oceantoken.ai/models/openai/gpt-5.3-codex) | $1.75 | $0.175 | $14.00 | 400,000 | [yes](https://developers.openai.com/api/docs/models/gpt-5.3-codex) |
+| [openai/gpt-5.4](https://oceantoken.ai/models/openai/gpt-5.4) | $2.50 | $0.25 | $15.00 | 1,050,000 | [yes](https://developers.openai.com/api/docs/pricing) |
+| [openai/gpt-5.4-mini](https://oceantoken.ai/models/openai/gpt-5.4-mini) | $0.75 | $0.075 | $4.50 | 400,000 | [yes](https://developers.openai.com/api/docs/pricing) |
+| [openai/gpt-5.5](https://oceantoken.ai/models/openai/gpt-5.5) | $5.00 | $0.50 | $30.00 | 1,050,000 | [yes](https://developers.openai.com/api/docs/pricing) |
+| [openai/gpt-5.5-pro](https://oceantoken.ai/models/openai/gpt-5.5-pro) | $30.00 | — | $180.00 | 1,050,000 | [yes](https://developers.openai.com/api/docs/pricing) |
+| [openai/gpt-5.6-luna](https://oceantoken.ai/models/openai/gpt-5.6-luna) | $0.20 | $0.02 | $1.20 | 1,050,000 | [yes](https://developers.openai.com/api/docs/pricing) |
+| [openai/gpt-5.6-sol](https://oceantoken.ai/models/openai/gpt-5.6-sol) | $5.00 | $0.50 | $30.00 | 1,050,000 | [yes](https://developers.openai.com/api/docs/pricing) |
+| [openai/gpt-5.6-terra](https://oceantoken.ai/models/openai/gpt-5.6-terra) | $2.00 | $0.20 | $12.00 | 1,050,000 | [yes](https://developers.openai.com/api/docs/pricing) |
+| [openai/gpt-6-astra](https://oceantoken.ai/models/openai/gpt-6-astra) | $10.00 | $1.00 | $50.00 | 1,050,000 | [yes](https://developers.openai.com/api/docs/pricing) |
+| [openai/gpt-6-luna](https://oceantoken.ai/models/openai/gpt-6-luna) | $0.10 | $0.01 | $0.50 | 1,050,000 | [yes](https://developers.openai.com/api/docs/pricing) |
+| [openai/gpt-6-sol](https://oceantoken.ai/models/openai/gpt-6-sol) | $2.00 | $0.20 | $10.00 | 1,050,000 | [yes](https://developers.openai.com/api/docs/pricing) |
+| [openai/gpt-6.1-sol](https://oceantoken.ai/models/openai/gpt-6.1-sol) | $2.00 | $0.10 | $10.00 | 1,050,000 | [yes](https://developers.openai.com/api/docs/pricing) |
+| [openai/gpt-6.1-terra](https://oceantoken.ai/models/openai/gpt-6.1-terra) | $1.00 | $0.05 | $5.00 | 1,050,000 | [yes](https://developers.openai.com/api/docs/pricing) |
+| [openai/gpt-6.2-astra](https://oceantoken.ai/models/openai/gpt-6.2-astra) | $8.00 | $0.40 | $40.00 | 1,050,000 | [yes](https://developers.openai.com/api/docs/pricing) |
+| [openai/gpt-6.2-sol](https://oceantoken.ai/models/openai/gpt-6.2-sol) | $2.00 | $0.10 | $10.00 | 1,050,000 | [yes](https://developers.openai.com/api/docs/pricing) |
+| [openai/gpt-6.3-astra](https://oceantoken.ai/models/openai/gpt-6.3-astra) | $8.00 | $0.40 | $40.00 | 1,050,000 | [yes](https://developers.openai.com/api/docs/pricing) |
+| [qwen/qwen3.8-omni-flash](https://oceantoken.ai/models/qwen/qwen3.8-omni-flash) | $0.15 | $0.016 | $0.47 | 983,616 | [yes](https://www.alibabacloud.com/help/en/model-studio/model-pricing) |
+| [x-ai/grok-4.20](https://oceantoken.ai/models/x-ai/grok-4.20) | $1.25 | $0.20 | $2.50 | 2,000,000 | [yes](https://docs.grok.com/docs/models) |
+| [x-ai/grok-4.20-multi-agent](https://oceantoken.ai/models/x-ai/grok-4.20-multi-agent) | $1.25 | $0.20 | $2.50 | 2,000,000 | [yes](https://docs.grok.com/docs/models) |
+| [x-ai/grok-4.3](https://oceantoken.ai/models/x-ai/grok-4.3) | $1.25 | $0.20 | $2.50 | 1,000,000 | [yes](https://docs.grok.com/docs/models) |
+| [x-ai/grok-4.5](https://oceantoken.ai/models/x-ai/grok-4.5) | $2.00 | $0.30 | $6.00 | 500,000 | [yes](https://docs.grok.com/docs/models) |
+| [x-ai/grok-4.6](https://oceantoken.ai/models/x-ai/grok-4.6) | $2.00 | $0.50 | $6.00 | 500,000 | [yes](https://docs.grok.com/docs/models) |
+| [x-ai/grok-4.7](https://oceantoken.ai/models/x-ai/grok-4.7) | $2.00 | $0.50 | $6.00 | 500,000 | [yes](https://docs.grok.com/docs/models) |
+| [z-ai/glm-4.6](https://oceantoken.ai/models/z-ai/glm-4.6) | $0.60 | $0.11 | $2.20 | 202,752 | [yes](https://docs.z.ai/guides/overview/pricing) |
+| [z-ai/glm-5](https://oceantoken.ai/models/z-ai/glm-5) | $1.00 | $0.20 | $3.20 | 204,800 | [yes](https://docs.z.ai/guides/overview/pricing) |
+| [z-ai/glm-5.1](https://oceantoken.ai/models/z-ai/glm-5.1) | $1.40 | $0.26 | $4.40 | 202,752 | [yes](https://docs.z.ai/guides/overview/pricing) |
+| [z-ai/glm-5.2](https://oceantoken.ai/models/z-ai/glm-5.2) | $1.40 | $0.26 | $4.40 | 1,048,576 | [yes](https://docs.z.ai/guides/overview/pricing) |
+| [z-ai/glm-5.3](https://oceantoken.ai/models/z-ai/glm-5.3) | $1.40 | $0.26 | $4.40 | 1,048,576 | [yes](https://docs.z.ai/guides/overview/pricing) |
+| [z-ai/glm-5.3-flash](https://oceantoken.ai/models/z-ai/glm-5.3-flash) | $0.15 | $0.03 | $0.50 | 1,048,576 | [yes](https://docs.z.ai/guides/overview/pricing) |
+| [z-ai/glm-5.3-flashx](https://oceantoken.ai/models/z-ai/glm-5.3-flashx) | $0.37 | $0.075 | $1.25 | 1,048,576 | [yes](https://docs.z.ai/guides/overview/pricing) |
 
 ### Video models (USD per second, lowest listed tier)
 
 | Model | From / second | Resolutions |
 |---|---:|---|
+| [bytedance/seedance-2.0-mini](https://oceantoken.ai/models/bytedance/seedance-2.0-mini) | $0.0352 | 480p, 720p |
+| [bytedance/seedance-2.0-fast](https://oceantoken.ai/models/bytedance/seedance-2.0-fast) | $0.0562 | 480p, 720p |
+| [bytedance/seedance-2.5-flash](https://oceantoken.ai/models/bytedance/seedance-2.5-flash) | $0.0673 | 480p, 720p |
+| [bytedance/seedance-2.0](https://oceantoken.ai/models/bytedance/seedance-2.0) | $0.0703 | 1080p, 480p, 4k, 720p |
+| [bytedance/seedance-2.5](https://oceantoken.ai/models/bytedance/seedance-2.5) | $0.1028 | 1080p, 480p, 720p |
+| [bytedance/seedance-2.6](https://oceantoken.ai/models/bytedance/seedance-2.6) | $0.2527 | 1080p, 4k, 720p |
 <!-- AUTO:END -->
 
 Every price here is the model publisher's own official price, in USD, before tax, for standard

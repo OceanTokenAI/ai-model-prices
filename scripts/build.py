@@ -121,19 +121,31 @@ UNVERIFIED = "list_unverified"
 
 
 def sources() -> dict:
-    out = {mid: {"url": url, "pricing": checked} for mid, (url, checked) in VERIFIED_LIST.items()}
+    out = {mid: {"url": url, "checked": "2026-12-02", "pricing": checked} for mid, (url, checked) in VERIFIED_LIST.items()}
     if SOURCES_FILE.exists():
         out.update(json.loads(SOURCES_FILE.read_text()))
     return out
 
 
+def matches(rec: dict, checked: dict) -> bool:
+    """Every checked figure equals the catalog's. Video: every published resolution was checked and matches."""
+    by_res = checked.get("per_1m_tokens_by_resolution")
+    if by_res is not None:
+        rows = rec["pricing"].get("by_resolution") or []
+        return bool(rows) and all(by_res.get(r.get("resolution")) == r.get("per_1m_tokens") for r in rows)
+    return bool(checked) and all(rec["pricing"].get(k) == v for k, v in checked.items())
+
+
 def with_source(rec: dict, src: dict | None) -> dict:
-    """Official when every checked field matches the catalog; otherwise list_unverified, no source."""
-    if src and all(rec["pricing"].get(k) == v for k, v in src["pricing"].items()):
-        if rec["id"] in VERIFIED_LIST:
+    """Official when every checked figure matches the catalog; otherwise list_unverified, no source.
+    Only the checked figures are published (a figure the publisher's page does not show is left out)."""
+    if src and matches(rec, src["pricing"]):
+        if "per_1m_tokens_by_resolution" not in src["pricing"]:
             rec["pricing"] = dict(src["pricing"])
         rec["price_basis"] = "official"
         rec["price_source"] = src["url"]
+        if src.get("checked"):
+            rec["price_checked"] = src["checked"]
     else:
         rec["price_basis"] = UNVERIFIED
         rec.pop("price_source", None)
@@ -356,6 +368,63 @@ def hold_flaps(prev: list[dict], rows: list[dict], past: list, today: str) -> li
     return held
 
 
+UNITS = {
+    "input_per_1m_tokens": ("input", "USD per 1M tokens"),
+    "cached_input_per_1m_tokens": ("cached_input", "USD per 1M tokens"),
+    "output_per_1m_tokens": ("output", "USD per 1M tokens"),
+    "audio_input_per_1m_tokens": ("audio_input", "USD per 1M tokens"),
+    "audio_output_per_1m_tokens": ("audio_output", "USD per 1M tokens"),
+    "per_second_from": ("per_second_from", "USD per second"),
+    "per_image_from": ("per_image_from", "USD per image"),
+    "per_megapixel": ("per_megapixel", "USD per megapixel"),
+    "per_1m_characters": ("per_1m_characters", "USD per 1M characters"),
+    "per_minute": ("per_minute", "USD per minute"),
+}
+PRICE_COLS = ["id", "publisher", "type", "price", "resolution", "usd", "unit", "source_url", "checked_on", "model_url"]
+
+
+def price_rows(rows: list[dict]) -> list[dict]:
+    """One row per price point: the long, machine-friendly form (data/prices.csv, data/prices.json)."""
+    out = []
+    for r in rows:
+        base = {"id": r["id"], "publisher": r["publisher"], "type": r["type"], "source_url": r.get("price_source"),
+                "checked_on": r.get("price_checked"), "model_url": r["url"]}
+        for k, v in r["pricing"].items():
+            if k == "by_resolution":
+                for t in v:
+                    if t.get("per_second") is not None:
+                        out.append({**base, "price": "per_second", "resolution": t.get("resolution"), "usd": t["per_second"], "unit": "USD per second"})
+                    if t.get("per_1m_tokens") is not None:
+                        out.append({**base, "price": "video_tokens", "resolution": t.get("resolution"), "usd": t["per_1m_tokens"], "unit": "USD per 1M video tokens"})
+            elif k in UNITS:
+                name, unit = UNITS[k]
+                out.append({**base, "price": name, "resolution": None, "usd": v, "unit": unit})
+    return out
+
+
+HISTORY_COLS = ["date", "id", "event", "field", "old", "new"]
+
+
+def history_rows(text: str) -> list[dict]:
+    """Every dated change in CHANGES.md as rows (data/history.csv): added, removed, or a price changed from old to new."""
+    out, day = [], None
+    for line in text.splitlines():
+        m = re.match(r"## (\d{4}-\d{2}-\d{2})", line)
+        if m:
+            day = m.group(1)
+            continue
+        if not day:
+            continue
+        m = re.match(r"- (added|removed) `([^`]+)`", line)
+        if m:
+            out.append({"date": day, "id": m.group(2), "event": m.group(1), "field": None, "old": None, "new": None})
+            continue
+        m = re.match(r"- `([^`]+)` (\S+): (\S+) -> (\S+)$", line)
+        if m:
+            out.append({"date": day, "id": m.group(1), "event": "changed", "field": m.group(2), "old": m.group(3), "new": m.group(4)})
+    return out
+
+
 def fmt(v):
     if v is None:
         return "—"
@@ -430,6 +499,12 @@ def main():
                 body = body[len(ch[0]) + 1:].lstrip("\n")
                 ch = ch[:-1] if ch[-1] == "" else ch
             cp.write_text(HEADER + "\n".join(ch) + ("\n" if ch else "") + body)
+    pr = price_rows(rows)
+    write_csv(DATA / "prices.csv", pr, PRICE_COLS)
+    (DATA / "prices.json").write_text(json.dumps({"as_of": today, "license": "CC-BY-4.0", "columns": PRICE_COLS,
+                                                  "prices": pr}, indent=1) + "\n")
+    if cp.exists():
+        write_csv(DATA / "history.csv", history_rows(cp.read_text()), HISTORY_COLS)
     rd = ROOT / "README.md"
     if rd.exists():
         txt = rd.read_text()
