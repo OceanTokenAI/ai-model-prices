@@ -1,1 +1,542 @@
-{}
+{
+ "anthropic/claude-fable-5": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 1.0,
+   "input_per_1m_tokens": 10.0,
+   "output_per_1m_tokens": 50.0
+  },
+  "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+ },
+ "anthropic/claude-fable-5.1": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.25,
+   "input_per_1m_tokens": 10.0,
+   "output_per_1m_tokens": 50.0
+  },
+  "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+ },
+ "anthropic/claude-fable-5.2": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.2,
+   "input_per_1m_tokens": 8.0,
+   "output_per_1m_tokens": 40.0
+  },
+  "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+ },
+ "anthropic/claude-haiku-4.5": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.1,
+   "input_per_1m_tokens": 1.0,
+   "output_per_1m_tokens": 5.0
+  },
+  "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+ },
+ "anthropic/claude-haiku-5.5": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.01,
+   "input_per_1m_tokens": 0.1,
+   "output_per_1m_tokens": 0.5
+  },
+  "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+ },
+ "anthropic/claude-opus-4.5": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.5,
+   "input_per_1m_tokens": 5.0,
+   "output_per_1m_tokens": 25.0
+  },
+  "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+ },
+ "anthropic/claude-opus-4.6": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.5,
+   "input_per_1m_tokens": 5.0,
+   "output_per_1m_tokens": 25.0
+  },
+  "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+ },
+ "anthropic/claude-opus-4.7": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.5,
+   "input_per_1m_tokens": 5.0,
+   "output_per_1m_tokens": 25.0
+  },
+  "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+ },
+ "anthropic/claude-opus-4.8": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.5,
+   "input_per_1m_tokens": 5.0,
+   "output_per_1m_tokens": 25.0
+  },
+  "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+ },
+ "anthropic/claude-opus-5": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.5,
+   "input_per_1m_tokens": 5.0,
+   "output_per_1m_tokens": 25.0
+  },
+  "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+ },
+ "anthropic/claude-opus-5.5": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.2,
+   "input_per_1m_tokens": 4.0,
+   "output_per_1m_tokens": 20.0
+  },
+  "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+ },
+ "anthropic/claude-sonnet-4.6": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.3,
+   "input_per_1m_tokens": 3.0,
+   "output_per_1m_tokens": 15.0
+  },
+  "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+ },
+ "anthropic/claude-sonnet-5": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.2,
+   "input_per_1m_tokens": 2.0,
+   "output_per_1m_tokens": 10.0
+  },
+  "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+ },
+ "anthropic/claude-sonnet-5.5": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.1,
+   "input_per_1m_tokens": 2.0,
+   "output_per_1m_tokens": 10.0
+  },
+  "url": "https://platform.claude.com/docs/en/about-claude/pricing"
+ },
+ "bytedance/seedance-2.0": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "per_1m_tokens_by_resolution": {
+    "1080p": 7.7,
+    "480p": 7.0,
+    "4k": 4.0,
+    "720p": 7.0
+   }
+  },
+  "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing"
+ },
+ "bytedance/seedance-2.0-fast": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "per_1m_tokens_by_resolution": {
+    "480p": 5.6,
+    "720p": 5.6
+   }
+  },
+  "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing"
+ },
+ "bytedance/seedance-2.0-mini": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "per_1m_tokens_by_resolution": {
+    "480p": 3.5,
+    "720p": 3.5
+   }
+  },
+  "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing"
+ },
+ "bytedance/seedance-2.5": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "per_1m_tokens_by_resolution": {
+    "1080p": 11.7,
+    "480p": 10.7,
+    "720p": 10.7
+   }
+  },
+  "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing"
+ },
+ "bytedance/seedance-2.5-flash": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "per_1m_tokens_by_resolution": {
+    "480p": 7.0,
+    "720p": 7.0
+   }
+  },
+  "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing"
+ },
+ "bytedance/seedance-2.6": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "per_1m_tokens_by_resolution": {
+    "1080p": 12.8,
+    "4k": 5.2,
+    "720p": 11.7
+   }
+  },
+  "url": "https://docs.byteplus.com/en/docs/modelark/model-pricing"
+ },
+ "deepseek/deepseek-v4-pro": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.044,
+   "input_per_1m_tokens": 1.32,
+   "output_per_1m_tokens": 3.96
+  },
+  "url": "https://api-docs.deepseek.com/quick_start/pricing"
+ },
+ "minimax/minimax-m3": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.06,
+   "input_per_1m_tokens": 0.3,
+   "output_per_1m_tokens": 1.2
+  },
+  "url": "https://platform.minimax.io/docs/guides/pricing"
+ },
+ "minimax/minimax-m3.1-flash": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.015,
+   "input_per_1m_tokens": 0.15,
+   "output_per_1m_tokens": 0.6
+  },
+  "url": "https://platform.minimax.io/docs/guides/pricing"
+ },
+ "minimax/minimax-m4": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.05,
+   "input_per_1m_tokens": 0.8,
+   "output_per_1m_tokens": 3.1
+  },
+  "url": "https://platform.minimax.io/docs/guides/pricing"
+ },
+ "mistralai/mistral-large-4-0": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.07,
+   "input_per_1m_tokens": 0.7,
+   "output_per_1m_tokens": 2.1
+  },
+  "url": "https://docs.mistral.ai/inference/pricing"
+ },
+ "moonshotai/kimi-k3": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.3,
+   "input_per_1m_tokens": 3.0,
+   "output_per_1m_tokens": 15.0
+  },
+  "url": "https://platform.kimi.ai/docs/pricing/chat"
+ },
+ "moonshotai/kimi-k3.1-pro": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.2,
+   "input_per_1m_tokens": 2.0,
+   "output_per_1m_tokens": 10.0
+  },
+  "url": "https://platform.kimi.ai/docs/pricing/chat"
+ },
+ "openai/gpt-5.2": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.175,
+   "input_per_1m_tokens": 1.75,
+   "output_per_1m_tokens": 14.0
+  },
+  "url": "https://developers.openai.com/api/docs/pricing"
+ },
+ "openai/gpt-5.3-codex": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.175,
+   "input_per_1m_tokens": 1.75,
+   "output_per_1m_tokens": 14.0
+  },
+  "url": "https://developers.openai.com/api/docs/models/gpt-5.3-codex"
+ },
+ "openai/gpt-5.4": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.25,
+   "input_per_1m_tokens": 2.5,
+   "output_per_1m_tokens": 15.0
+  },
+  "url": "https://developers.openai.com/api/docs/pricing"
+ },
+ "openai/gpt-5.4-mini": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.075,
+   "input_per_1m_tokens": 0.75,
+   "output_per_1m_tokens": 4.5
+  },
+  "url": "https://developers.openai.com/api/docs/pricing"
+ },
+ "openai/gpt-5.5": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.5,
+   "input_per_1m_tokens": 5.0,
+   "output_per_1m_tokens": 30.0
+  },
+  "url": "https://developers.openai.com/api/docs/pricing"
+ },
+ "openai/gpt-5.5-pro": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "input_per_1m_tokens": 30.0,
+   "output_per_1m_tokens": 180.0
+  },
+  "url": "https://developers.openai.com/api/docs/pricing"
+ },
+ "openai/gpt-5.6-luna": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.02,
+   "input_per_1m_tokens": 0.2,
+   "output_per_1m_tokens": 1.2
+  },
+  "url": "https://developers.openai.com/api/docs/pricing"
+ },
+ "openai/gpt-5.6-sol": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.5,
+   "input_per_1m_tokens": 5.0,
+   "output_per_1m_tokens": 30.0
+  },
+  "url": "https://developers.openai.com/api/docs/pricing"
+ },
+ "openai/gpt-5.6-terra": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.2,
+   "input_per_1m_tokens": 2.0,
+   "output_per_1m_tokens": 12.0
+  },
+  "url": "https://developers.openai.com/api/docs/pricing"
+ },
+ "openai/gpt-6-astra": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 1.0,
+   "input_per_1m_tokens": 10.0,
+   "output_per_1m_tokens": 50.0
+  },
+  "url": "https://developers.openai.com/api/docs/pricing"
+ },
+ "openai/gpt-6-luna": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.01,
+   "input_per_1m_tokens": 0.1,
+   "output_per_1m_tokens": 0.5
+  },
+  "url": "https://developers.openai.com/api/docs/pricing"
+ },
+ "openai/gpt-6-sol": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.2,
+   "input_per_1m_tokens": 2.0,
+   "output_per_1m_tokens": 10.0
+  },
+  "url": "https://developers.openai.com/api/docs/pricing"
+ },
+ "openai/gpt-6.1-sol": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.1,
+   "input_per_1m_tokens": 2.0,
+   "output_per_1m_tokens": 10.0
+  },
+  "url": "https://developers.openai.com/api/docs/pricing"
+ },
+ "openai/gpt-6.1-terra": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.05,
+   "input_per_1m_tokens": 1.0,
+   "output_per_1m_tokens": 5.0
+  },
+  "url": "https://developers.openai.com/api/docs/pricing"
+ },
+ "openai/gpt-6.2-astra": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.4,
+   "input_per_1m_tokens": 8.0,
+   "output_per_1m_tokens": 40.0
+  },
+  "url": "https://developers.openai.com/api/docs/pricing"
+ },
+ "openai/gpt-6.2-sol": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.1,
+   "input_per_1m_tokens": 2.0,
+   "output_per_1m_tokens": 10.0
+  },
+  "url": "https://developers.openai.com/api/docs/pricing"
+ },
+ "openai/gpt-6.3-astra": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.4,
+   "input_per_1m_tokens": 8.0,
+   "output_per_1m_tokens": 40.0
+  },
+  "url": "https://developers.openai.com/api/docs/pricing"
+ },
+ "qwen/qwen3.8-omni-flash": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.016,
+   "input_per_1m_tokens": 0.15,
+   "output_per_1m_tokens": 0.47
+  },
+  "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+ },
+ "x-ai/grok-4.20": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.2,
+   "input_per_1m_tokens": 1.25,
+   "output_per_1m_tokens": 2.5
+  },
+  "url": "https://docs.grok.com/docs/models"
+ },
+ "x-ai/grok-4.20-multi-agent": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.2,
+   "input_per_1m_tokens": 1.25,
+   "output_per_1m_tokens": 2.5
+  },
+  "url": "https://docs.grok.com/docs/models"
+ },
+ "x-ai/grok-4.3": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.2,
+   "input_per_1m_tokens": 1.25,
+   "output_per_1m_tokens": 2.5
+  },
+  "url": "https://docs.grok.com/docs/models"
+ },
+ "x-ai/grok-4.5": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.3,
+   "input_per_1m_tokens": 2.0,
+   "output_per_1m_tokens": 6.0
+  },
+  "url": "https://docs.grok.com/docs/models"
+ },
+ "x-ai/grok-4.6": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.5,
+   "input_per_1m_tokens": 2.0,
+   "output_per_1m_tokens": 6.0
+  },
+  "url": "https://docs.grok.com/docs/models"
+ },
+ "x-ai/grok-4.7": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.5,
+   "input_per_1m_tokens": 2.0,
+   "output_per_1m_tokens": 6.0
+  },
+  "url": "https://docs.grok.com/docs/models"
+ },
+ "z-ai/glm-4.6": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.11,
+   "input_per_1m_tokens": 0.6,
+   "output_per_1m_tokens": 2.2
+  },
+  "url": "https://docs.z.ai/guides/overview/pricing"
+ },
+ "z-ai/glm-5": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.2,
+   "input_per_1m_tokens": 1.0,
+   "output_per_1m_tokens": 3.2
+  },
+  "url": "https://docs.z.ai/guides/overview/pricing"
+ },
+ "z-ai/glm-5.1": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.26,
+   "input_per_1m_tokens": 1.4,
+   "output_per_1m_tokens": 4.4
+  },
+  "url": "https://docs.z.ai/guides/overview/pricing"
+ },
+ "z-ai/glm-5.2": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.26,
+   "input_per_1m_tokens": 1.4,
+   "output_per_1m_tokens": 4.4
+  },
+  "url": "https://docs.z.ai/guides/overview/pricing"
+ },
+ "z-ai/glm-5.3": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.26,
+   "input_per_1m_tokens": 1.4,
+   "output_per_1m_tokens": 4.4
+  },
+  "url": "https://docs.z.ai/guides/overview/pricing"
+ },
+ "z-ai/glm-5.3-flash": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.03,
+   "input_per_1m_tokens": 0.15,
+   "output_per_1m_tokens": 0.5
+  },
+  "url": "https://docs.z.ai/guides/overview/pricing"
+ },
+ "z-ai/glm-5.3-flashx": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.075,
+   "input_per_1m_tokens": 0.37,
+   "output_per_1m_tokens": 1.25
+  },
+  "url": "https://docs.z.ai/guides/overview/pricing"
+ },
+ "z-ai/glm-5.4": {
+  "checked": "2026-12-18",
+  "pricing": {
+   "cached_input_per_1m_tokens": 0.26,
+   "input_per_1m_tokens": 1.4,
+   "output_per_1m_tokens": 4.4
+  },
+  "url": "https://docs.z.ai/guides/overview/pricing"
+ }
+}
