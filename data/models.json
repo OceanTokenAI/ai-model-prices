@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "source": "https://oceantoken.ai/models",
  "license": "CC-BY-4.0",
  "models": [
@@ -2210,7 +2210,7 @@
    "type": "chat",
    "price_basis": "official",
    "context_window": 202752,
-   "max_output_tokens": 65535,
+   "max_output_tokens": 128000,
    "input_modalities": [
     "text"
    ],
