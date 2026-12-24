@@ -34,7 +34,7 @@ publisher's own price page; anything we could not match, or that the page does n
 ## Quick look
 
 <!-- AUTO:START -->
-_Last updated: **2026-12-23** (UTC). 71 models in `data/models.json`._
+_Last updated: **2026-12-24** (UTC). 71 models in `data/models.json`._
 
 ### Language models from the leading labs (USD per 1M tokens, publisher list price)
 
