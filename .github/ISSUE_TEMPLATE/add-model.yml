@@ -1,0 +1,12 @@
+name: Add a model
+description: Ask for a model that is not in the dataset yet.
+labels: ["model request"]
+body:
+  - type: input
+    id: model
+    attributes: {label: Model name and publisher}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: Link to the publisher's official price page}
+    validations: {required: true}

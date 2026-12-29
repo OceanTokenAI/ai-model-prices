@@ -32,6 +32,9 @@ anthropic/claude-opus-5,anthropic,chat,output,,25.0,USD per 1M tokens,https://pl
 anthropic/claude-opus-5.5,anthropic,chat,cached_input,,0.2,USD per 1M tokens,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-18,https://oceantoken.ai/models/anthropic/claude-opus-5.5
 anthropic/claude-opus-5.5,anthropic,chat,input,,4.0,USD per 1M tokens,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-18,https://oceantoken.ai/models/anthropic/claude-opus-5.5
 anthropic/claude-opus-5.5,anthropic,chat,output,,20.0,USD per 1M tokens,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-18,https://oceantoken.ai/models/anthropic/claude-opus-5.5
+anthropic/claude-opus-5.6,anthropic,chat,cached_input,,0.2,USD per 1M tokens,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-29,https://oceantoken.ai/models/anthropic/claude-opus-5.6
+anthropic/claude-opus-5.6,anthropic,chat,input,,4.0,USD per 1M tokens,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-29,https://oceantoken.ai/models/anthropic/claude-opus-5.6
+anthropic/claude-opus-5.6,anthropic,chat,output,,20.0,USD per 1M tokens,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-29,https://oceantoken.ai/models/anthropic/claude-opus-5.6
 anthropic/claude-sonnet-4.6,anthropic,chat,cached_input,,0.3,USD per 1M tokens,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-18,https://oceantoken.ai/models/anthropic/claude-sonnet-4.6
 anthropic/claude-sonnet-4.6,anthropic,chat,input,,3.0,USD per 1M tokens,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-18,https://oceantoken.ai/models/anthropic/claude-sonnet-4.6
 anthropic/claude-sonnet-4.6,anthropic,chat,output,,15.0,USD per 1M tokens,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-18,https://oceantoken.ai/models/anthropic/claude-sonnet-4.6
@@ -41,6 +44,9 @@ anthropic/claude-sonnet-5,anthropic,chat,output,,10.0,USD per 1M tokens,https://
 anthropic/claude-sonnet-5.5,anthropic,chat,cached_input,,0.1,USD per 1M tokens,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-18,https://oceantoken.ai/models/anthropic/claude-sonnet-5.5
 anthropic/claude-sonnet-5.5,anthropic,chat,input,,2.0,USD per 1M tokens,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-18,https://oceantoken.ai/models/anthropic/claude-sonnet-5.5
 anthropic/claude-sonnet-5.5,anthropic,chat,output,,10.0,USD per 1M tokens,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-18,https://oceantoken.ai/models/anthropic/claude-sonnet-5.5
+anthropic/claude-sonnet-5.6,anthropic,chat,cached_input,,0.1,USD per 1M tokens,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-29,https://oceantoken.ai/models/anthropic/claude-sonnet-5.6
+anthropic/claude-sonnet-5.6,anthropic,chat,input,,2.0,USD per 1M tokens,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-29,https://oceantoken.ai/models/anthropic/claude-sonnet-5.6
+anthropic/claude-sonnet-5.6,anthropic,chat,output,,10.0,USD per 1M tokens,https://platform.claude.com/docs/en/about-claude/pricing,2026-12-29,https://oceantoken.ai/models/anthropic/claude-sonnet-5.6
 bytedance/seedance-2.0,bytedance,video_generation,per_second_from,,0.070308,USD per second,https://docs.byteplus.com/en/docs/modelark/model-pricing,2026-12-18,https://oceantoken.ai/models/bytedance/seedance-2.0
 bytedance/seedance-2.0,bytedance,video_generation,per_second,480p,0.070308,USD per second,https://docs.byteplus.com/en/docs/modelark/model-pricing,2026-12-18,https://oceantoken.ai/models/bytedance/seedance-2.0
 bytedance/seedance-2.0,bytedance,video_generation,video_tokens,480p,7.0,USD per 1M video tokens,https://docs.byteplus.com/en/docs/modelark/model-pricing,2026-12-18,https://oceantoken.ai/models/bytedance/seedance-2.0
@@ -110,6 +116,12 @@ google/gemini-3.5-transcribe,google,audio_transcription,audio_input,,2.0,USD per
 google/gemini-3.5-transcribe,google,audio_transcription,output,,12.0,USD per 1M tokens,https://aistudio.google.com/docs/pricing,2026-12-02,https://oceantoken.ai/models/google/gemini-3.5-transcribe
 google/gemini-4-argon,google,chat,input,,4.0,USD per 1M tokens,https://aistudio.google.com/docs/pricing,2026-12-02,https://oceantoken.ai/models/google/gemini-4-argon
 google/gemini-4-argon,google,chat,output,,20.0,USD per 1M tokens,https://aistudio.google.com/docs/pricing,2026-12-02,https://oceantoken.ai/models/google/gemini-4-argon
+google/gemini-4-carbon,google,chat,cached_input,,0.2,USD per 1M tokens,https://aistudio.google.com/docs/pricing,2026-12-29,https://oceantoken.ai/models/google/gemini-4-carbon
+google/gemini-4-carbon,google,chat,input,,4.0,USD per 1M tokens,https://aistudio.google.com/docs/pricing,2026-12-29,https://oceantoken.ai/models/google/gemini-4-carbon
+google/gemini-4-carbon,google,chat,output,,20.0,USD per 1M tokens,https://aistudio.google.com/docs/pricing,2026-12-29,https://oceantoken.ai/models/google/gemini-4-carbon
+google/gemini-4-neon,google,chat,cached_input,,0.15,USD per 1M tokens,https://aistudio.google.com/docs/pricing,2026-12-29,https://oceantoken.ai/models/google/gemini-4-neon
+google/gemini-4-neon,google,chat,input,,3.0,USD per 1M tokens,https://aistudio.google.com/docs/pricing,2026-12-29,https://oceantoken.ai/models/google/gemini-4-neon
+google/gemini-4-neon,google,chat,output,,15.0,USD per 1M tokens,https://aistudio.google.com/docs/pricing,2026-12-29,https://oceantoken.ai/models/google/gemini-4-neon
 google/gemini-embedding-001,google,embedding,input,,0.15,USD per 1M tokens,https://aistudio.google.com/docs/pricing,2026-12-02,https://oceantoken.ai/models/google/gemini-embedding-001
 google/gemini-embedding-2,google,embedding,input,,0.2,USD per 1M tokens,https://aistudio.google.com/docs/pricing,2026-12-02,https://oceantoken.ai/models/google/gemini-embedding-2
 minimax/minimax-m3,minimax,chat,cached_input,,0.06,USD per 1M tokens,https://platform.minimax.io/docs/guides/pricing,2026-12-18,https://oceantoken.ai/models/minimax/minimax-m3
@@ -118,6 +130,9 @@ minimax/minimax-m3,minimax,chat,output,,1.2,USD per 1M tokens,https://platform.m
 minimax/minimax-m3.1-flash,minimax,chat,cached_input,,0.015,USD per 1M tokens,https://platform.minimax.io/docs/guides/pricing,2026-12-18,https://oceantoken.ai/models/minimax/minimax-m3.1-flash
 minimax/minimax-m3.1-flash,minimax,chat,input,,0.15,USD per 1M tokens,https://platform.minimax.io/docs/guides/pricing,2026-12-18,https://oceantoken.ai/models/minimax/minimax-m3.1-flash
 minimax/minimax-m3.1-flash,minimax,chat,output,,0.6,USD per 1M tokens,https://platform.minimax.io/docs/guides/pricing,2026-12-18,https://oceantoken.ai/models/minimax/minimax-m3.1-flash
+minimax/minimax-m4,minimax,chat,cached_input,,0.05,USD per 1M tokens,https://platform.minimax.io/docs/guides/pricing,2026-12-29,https://oceantoken.ai/models/minimax/minimax-m4
+minimax/minimax-m4,minimax,chat,input,,0.8,USD per 1M tokens,https://platform.minimax.io/docs/guides/pricing,2026-12-29,https://oceantoken.ai/models/minimax/minimax-m4
+minimax/minimax-m4,minimax,chat,output,,3.1,USD per 1M tokens,https://platform.minimax.io/docs/guides/pricing,2026-12-29,https://oceantoken.ai/models/minimax/minimax-m4
 mistralai/mistral-large-4-0,mistralai,chat,cached_input,,0.07,USD per 1M tokens,https://docs.mistral.ai/inference/pricing,2026-12-18,https://oceantoken.ai/models/mistralai/mistral-large-4-0
 mistralai/mistral-large-4-0,mistralai,chat,input,,0.7,USD per 1M tokens,https://docs.mistral.ai/inference/pricing,2026-12-18,https://oceantoken.ai/models/mistralai/mistral-large-4-0
 mistralai/mistral-large-4-0,mistralai,chat,output,,2.1,USD per 1M tokens,https://docs.mistral.ai/inference/pricing,2026-12-18,https://oceantoken.ai/models/mistralai/mistral-large-4-0
@@ -127,6 +142,24 @@ moonshotai/kimi-k3,moonshotai,chat,output,,15.0,USD per 1M tokens,https://platfo
 moonshotai/kimi-k3.1-pro,moonshotai,chat,cached_input,,0.2,USD per 1M tokens,https://platform.kimi.ai/docs/pricing/chat,2026-12-18,https://oceantoken.ai/models/moonshotai/kimi-k3.1-pro
 moonshotai/kimi-k3.1-pro,moonshotai,chat,input,,2.0,USD per 1M tokens,https://platform.kimi.ai/docs/pricing/chat,2026-12-18,https://oceantoken.ai/models/moonshotai/kimi-k3.1-pro
 moonshotai/kimi-k3.1-pro,moonshotai,chat,output,,10.0,USD per 1M tokens,https://platform.kimi.ai/docs/pricing/chat,2026-12-18,https://oceantoken.ai/models/moonshotai/kimi-k3.1-pro
+openai/gpt-4.1,openai,chat,cached_input,,0.5,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-4.1,2026-12-29,https://oceantoken.ai/models/openai/gpt-4.1
+openai/gpt-4.1,openai,chat,input,,2.0,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-4.1,2026-12-29,https://oceantoken.ai/models/openai/gpt-4.1
+openai/gpt-4.1,openai,chat,output,,8.0,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-4.1,2026-12-29,https://oceantoken.ai/models/openai/gpt-4.1
+openai/gpt-4o,openai,chat,cached_input,,1.25,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-4o,2026-12-29,https://oceantoken.ai/models/openai/gpt-4o
+openai/gpt-4o,openai,chat,input,,2.5,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-4o,2026-12-29,https://oceantoken.ai/models/openai/gpt-4o
+openai/gpt-4o,openai,chat,output,,10.0,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-4o,2026-12-29,https://oceantoken.ai/models/openai/gpt-4o
+openai/gpt-5,openai,chat,cached_input,,0.125,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-5,2026-12-29,https://oceantoken.ai/models/openai/gpt-5
+openai/gpt-5,openai,chat,input,,1.25,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-5,2026-12-29,https://oceantoken.ai/models/openai/gpt-5
+openai/gpt-5,openai,chat,output,,10.0,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-5,2026-12-29,https://oceantoken.ai/models/openai/gpt-5
+openai/gpt-5-mini,openai,chat,input,,0.25,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-5-mini,2026-12-29,https://oceantoken.ai/models/openai/gpt-5-mini
+openai/gpt-5-mini,openai,chat,output,,2.0,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-5-mini,2026-12-29,https://oceantoken.ai/models/openai/gpt-5-mini
+openai/gpt-5-nano,openai,chat,input,,0.05,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-5-nano,2026-12-29,https://oceantoken.ai/models/openai/gpt-5-nano
+openai/gpt-5-nano,openai,chat,output,,0.4,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-5-nano,2026-12-29,https://oceantoken.ai/models/openai/gpt-5-nano
+openai/gpt-5-pro,openai,chat,input,,15.0,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-5-pro,2026-12-29,https://oceantoken.ai/models/openai/gpt-5-pro
+openai/gpt-5-pro,openai,chat,output,,120.0,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-5-pro,2026-12-29,https://oceantoken.ai/models/openai/gpt-5-pro
+openai/gpt-5.1,openai,chat,cached_input,,0.125,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-5.1,2026-12-29,https://oceantoken.ai/models/openai/gpt-5.1
+openai/gpt-5.1,openai,chat,input,,1.25,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-5.1,2026-12-29,https://oceantoken.ai/models/openai/gpt-5.1
+openai/gpt-5.1,openai,chat,output,,10.0,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-5.1,2026-12-29,https://oceantoken.ai/models/openai/gpt-5.1
 openai/gpt-5.2,openai,chat,cached_input,,0.175,USD per 1M tokens,https://developers.openai.com/api/docs/pricing,2026-12-18,https://oceantoken.ai/models/openai/gpt-5.2
 openai/gpt-5.2,openai,chat,input,,1.75,USD per 1M tokens,https://developers.openai.com/api/docs/pricing,2026-12-18,https://oceantoken.ai/models/openai/gpt-5.2
 openai/gpt-5.2,openai,chat,output,,14.0,USD per 1M tokens,https://developers.openai.com/api/docs/pricing,2026-12-18,https://oceantoken.ai/models/openai/gpt-5.2
@@ -139,6 +172,9 @@ openai/gpt-5.4,openai,chat,output,,15.0,USD per 1M tokens,https://developers.ope
 openai/gpt-5.4-mini,openai,chat,cached_input,,0.075,USD per 1M tokens,https://developers.openai.com/api/docs/pricing,2026-12-18,https://oceantoken.ai/models/openai/gpt-5.4-mini
 openai/gpt-5.4-mini,openai,chat,input,,0.75,USD per 1M tokens,https://developers.openai.com/api/docs/pricing,2026-12-18,https://oceantoken.ai/models/openai/gpt-5.4-mini
 openai/gpt-5.4-mini,openai,chat,output,,4.5,USD per 1M tokens,https://developers.openai.com/api/docs/pricing,2026-12-18,https://oceantoken.ai/models/openai/gpt-5.4-mini
+openai/gpt-5.4-nano,openai,chat,cached_input,,0.02,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-5.4-nano,2026-12-29,https://oceantoken.ai/models/openai/gpt-5.4-nano
+openai/gpt-5.4-nano,openai,chat,input,,0.2,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-5.4-nano,2026-12-29,https://oceantoken.ai/models/openai/gpt-5.4-nano
+openai/gpt-5.4-nano,openai,chat,output,,1.25,USD per 1M tokens,https://developers.openai.com/api/docs/models/gpt-5.4-nano,2026-12-29,https://oceantoken.ai/models/openai/gpt-5.4-nano
 openai/gpt-5.5,openai,chat,cached_input,,0.5,USD per 1M tokens,https://developers.openai.com/api/docs/pricing,2026-12-18,https://oceantoken.ai/models/openai/gpt-5.5
 openai/gpt-5.5,openai,chat,input,,5.0,USD per 1M tokens,https://developers.openai.com/api/docs/pricing,2026-12-18,https://oceantoken.ai/models/openai/gpt-5.5
 openai/gpt-5.5,openai,chat,output,,30.0,USD per 1M tokens,https://developers.openai.com/api/docs/pricing,2026-12-18,https://oceantoken.ai/models/openai/gpt-5.5
@@ -180,6 +216,8 @@ openai/gpt-6.3-astra,openai,chat,output,,40.0,USD per 1M tokens,https://develope
 qwen/qwen3.8-omni-flash,qwen,chat,cached_input,,0.016,USD per 1M tokens,https://www.alibabacloud.com/help/en/model-studio/model-pricing,2026-12-18,https://oceantoken.ai/models/qwen/qwen3.8-omni-flash
 qwen/qwen3.8-omni-flash,qwen,chat,input,,0.15,USD per 1M tokens,https://www.alibabacloud.com/help/en/model-studio/model-pricing,2026-12-18,https://oceantoken.ai/models/qwen/qwen3.8-omni-flash
 qwen/qwen3.8-omni-flash,qwen,chat,output,,0.47,USD per 1M tokens,https://www.alibabacloud.com/help/en/model-studio/model-pricing,2026-12-18,https://oceantoken.ai/models/qwen/qwen3.8-omni-flash
+qwen/qwen4-max,qwen,chat,input,,1.5,USD per 1M tokens,https://www.alibabacloud.com/help/en/model-studio/model-pricing,2026-12-29,https://oceantoken.ai/models/qwen/qwen4-max
+qwen/qwen4-max,qwen,chat,output,,4.5,USD per 1M tokens,https://www.alibabacloud.com/help/en/model-studio/model-pricing,2026-12-29,https://oceantoken.ai/models/qwen/qwen4-max
 x-ai/grok-4.20,x-ai,chat,cached_input,,0.2,USD per 1M tokens,https://docs.grok.com/docs/models,2026-12-18,https://oceantoken.ai/models/x-ai/grok-4.20
 x-ai/grok-4.20,x-ai,chat,input,,1.25,USD per 1M tokens,https://docs.grok.com/docs/models,2026-12-18,https://oceantoken.ai/models/x-ai/grok-4.20
 x-ai/grok-4.20,x-ai,chat,output,,2.5,USD per 1M tokens,https://docs.grok.com/docs/models,2026-12-18,https://oceantoken.ai/models/x-ai/grok-4.20
@@ -201,6 +239,9 @@ x-ai/grok-4.7,x-ai,chat,output,,6.0,USD per 1M tokens,https://docs.grok.com/docs
 z-ai/glm-4.6,z-ai,chat,cached_input,,0.11,USD per 1M tokens,https://docs.z.ai/guides/overview/pricing,2026-12-18,https://oceantoken.ai/models/z-ai/glm-4.6
 z-ai/glm-4.6,z-ai,chat,input,,0.6,USD per 1M tokens,https://docs.z.ai/guides/overview/pricing,2026-12-18,https://oceantoken.ai/models/z-ai/glm-4.6
 z-ai/glm-4.6,z-ai,chat,output,,2.2,USD per 1M tokens,https://docs.z.ai/guides/overview/pricing,2026-12-18,https://oceantoken.ai/models/z-ai/glm-4.6
+z-ai/glm-4.7,z-ai,chat,cached_input,,0.11,USD per 1M tokens,https://docs.z.ai/guides/overview/pricing,2026-12-29,https://oceantoken.ai/models/z-ai/glm-4.7
+z-ai/glm-4.7,z-ai,chat,input,,0.6,USD per 1M tokens,https://docs.z.ai/guides/overview/pricing,2026-12-29,https://oceantoken.ai/models/z-ai/glm-4.7
+z-ai/glm-4.7,z-ai,chat,output,,2.2,USD per 1M tokens,https://docs.z.ai/guides/overview/pricing,2026-12-29,https://oceantoken.ai/models/z-ai/glm-4.7
 z-ai/glm-5,z-ai,chat,cached_input,,0.2,USD per 1M tokens,https://docs.z.ai/guides/overview/pricing,2026-12-18,https://oceantoken.ai/models/z-ai/glm-5
 z-ai/glm-5,z-ai,chat,input,,1.0,USD per 1M tokens,https://docs.z.ai/guides/overview/pricing,2026-12-18,https://oceantoken.ai/models/z-ai/glm-5
 z-ai/glm-5,z-ai,chat,output,,3.2,USD per 1M tokens,https://docs.z.ai/guides/overview/pricing,2026-12-18,https://oceantoken.ai/models/z-ai/glm-5
@@ -219,3 +260,6 @@ z-ai/glm-5.3-flash,z-ai,chat,output,,0.5,USD per 1M tokens,https://docs.z.ai/gui
 z-ai/glm-5.3-flashx,z-ai,chat,cached_input,,0.075,USD per 1M tokens,https://docs.z.ai/guides/overview/pricing,2026-12-18,https://oceantoken.ai/models/z-ai/glm-5.3-flashx
 z-ai/glm-5.3-flashx,z-ai,chat,input,,0.37,USD per 1M tokens,https://docs.z.ai/guides/overview/pricing,2026-12-18,https://oceantoken.ai/models/z-ai/glm-5.3-flashx
 z-ai/glm-5.3-flashx,z-ai,chat,output,,1.25,USD per 1M tokens,https://docs.z.ai/guides/overview/pricing,2026-12-18,https://oceantoken.ai/models/z-ai/glm-5.3-flashx
+z-ai/glm-5.4,z-ai,chat,cached_input,,0.26,USD per 1M tokens,https://docs.z.ai/guides/overview/pricing,2026-12-29,https://oceantoken.ai/models/z-ai/glm-5.4
+z-ai/glm-5.4,z-ai,chat,input,,1.4,USD per 1M tokens,https://docs.z.ai/guides/overview/pricing,2026-12-29,https://oceantoken.ai/models/z-ai/glm-5.4
+z-ai/glm-5.4,z-ai,chat,output,,4.4,USD per 1M tokens,https://docs.z.ai/guides/overview/pricing,2026-12-29,https://oceantoken.ai/models/z-ai/glm-5.4
