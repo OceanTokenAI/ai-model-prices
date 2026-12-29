@@ -436,13 +436,43 @@ def fmt(v):
     return "$" + s
 
 
-def readme_tables(rows: list[dict], today: str) -> str:
+RECENT_DAYS = 30
+NEW_DAYS = 7
+
+
+def readme_recent(hist: list[dict], rows: list[dict], today: str) -> list[str]:
+    """What moved lately: price changes of the last RECENT_DAYS days and models added in the last NEW_DAYS days."""
+    live = {r["id"]: r["url"] for r in rows}
+    now = {(r["id"], k, str(v)) for r in rows for k, v in r["pricing"].items()}  # checked figures only
+    ago = lambda n: (dt.date.fromisoformat(today) - dt.timedelta(days=n)).isoformat()
+    moved = [h for h in hist if h["event"] == "changed" and h["date"] >= ago(RECENT_DAYS)
+             and h["field"] in UNITS and h["old"] != "None" and (h["id"], h["field"], h["new"]) in now]
+    fresh = sorted({h["id"] for h in hist if h["event"] == "added" and h["date"] >= ago(NEW_DAYS) and h["id"] in live})
+    out = ["### Latest changes", ""]
+    if moved:
+        out += [f"Price changes in the last {RECENT_DAYS} days:", "",
+                "| Date | Model | Price | Old | New |", "|---|---|---|---:|---:|"]
+        for h in moved[:10]:
+            name, unit = UNITS[h["field"]]
+            out.append(f"| {h['date']} | [{h['id']}]({live[h['id']]}) | {name.replace('_', ' ')}, {unit} | "
+                       f"{fmt(float(h['old']))} | {fmt(float(h['new']))} |")
+        out.append("")
+    else:
+        out += [f"No listed price changed in the last {RECENT_DAYS} days.", ""]
+    if fresh:
+        more = f" and {len(fresh) - 20} more" if len(fresh) > 20 else ""
+        out += [f"Added in the last {NEW_DAYS} days: " + ", ".join(f"[{i}]({live[i]})" for i in fresh[:20]) + more + ".", ""]
+    return out + ["Full log: [CHANGES.md](CHANGES.md) · [`data/history.csv`](data/history.csv)", ""]
+
+
+def readme_tables(rows: list[dict], today: str, hist: list[dict] | None = None) -> str:
     llm = [r for r in rows if r["type"] == "chat" and r["price_basis"] == "official"
            and r["publisher"] in LEADING and not r.get("retires")]
     llm.sort(key=lambda r: (r["publisher"], r["id"]))
     vid = [r for r in rows if r["type"] == "video_generation"]
     vid.sort(key=lambda r: r["pricing"].get("per_second_from") or 9e9)
     out = [f"_Last updated: **{today}** (UTC). {len(rows)} models in `data/models.json`._", "",
+           *readme_recent(hist or [], rows, today),
            "### Language models from the leading labs (USD per 1M tokens, publisher list price)", "",
            "Every other model is in [`data/llm.csv`](data/llm.csv). **Checked** links the publisher's own price page "
            "each price was checked against.", "",
@@ -509,7 +539,7 @@ def main():
     if rd.exists():
         txt = rd.read_text()
         txt = re.sub(r"(<!-- AUTO:START -->).*?(<!-- AUTO:END -->)",
-                     lambda m: m.group(1) + "\n" + readme_tables(rows, today) + "\n" + m.group(2),
+                     lambda m: m.group(1) + "\n" + readme_tables(rows, today, history_rows(cp.read_text()) if cp.exists() else []) + "\n" + m.group(2),
                      txt, flags=re.S)
         rd.write_text(txt)
     for line in held:
