@@ -1,6 +1,6 @@
 {
   "name": "ai-model-prices",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Look up official AI model API prices and estimate a request's cost from the command line.",
   "license": "MIT",
   "type": "module",

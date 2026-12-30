@@ -46,6 +46,7 @@ npx github:OceanTokenAI/ai-model-prices --sort output --json
 
 It reads the latest data from this repository and works offline with the bundled copy (`--offline`).
 Token costs use the standard list price; long-context, batch and regional prices are not modelled.
+If no cached price is listed for a model, `--cached` tokens are charged at its input price.
 
 ## Quick look
 
