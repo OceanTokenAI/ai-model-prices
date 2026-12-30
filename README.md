@@ -34,7 +34,7 @@ publisher's own price page; anything we could not match, or that the page does n
 ## Quick look
 
 <!-- AUTO:START -->
-_Last updated: **2026-12-29** (UTC). 87 models in `data/models.json`._
+_Last updated: **2026-12-30** (UTC). 87 models in `data/models.json`._
 
 ### Latest changes
 
