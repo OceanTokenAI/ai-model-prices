@@ -1,0 +1,13 @@
+{
+  "name": "ai-model-prices",
+  "version": "1.0.0",
+  "description": "Look up official AI model API prices and estimate a request's cost from the command line.",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "ai-model-prices": "bin/ai-model-prices.mjs" },
+  "files": ["bin", "data/models.json", "LICENSE", "LICENSE-DATA"],
+  "scripts": { "test": "node --test test/*.test.mjs" },
+  "engines": { "node": ">=18" },
+  "repository": { "type": "git", "url": "git+https://github.com/OceanTokenAI/ai-model-prices.git" },
+  "homepage": "https://github.com/OceanTokenAI/ai-model-prices"
+}
