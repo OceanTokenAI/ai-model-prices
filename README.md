@@ -31,6 +31,23 @@ Raw URLs are stable, so a script can read them directly, for example
 **Only checked official prices are included.** A price is published only when every figure equals the
 publisher's own price page; anything we could not match, or that the page does not show, is left out.
 
+## Look up a price from the command line
+
+![Terminal demo: looking up Claude Opus prices and the cost of a request, then the cost of a Seedance clip](assets/cli.gif)
+
+No install and no account needed, only Node.js 18 or later:
+
+```
+npx github:OceanTokenAI/ai-model-prices claude opus
+npx github:OceanTokenAI/ai-model-prices gpt-6 --in 20000 --out 1000 --cached 15000
+npx github:OceanTokenAI/ai-model-prices seedance --seconds 5
+npx github:OceanTokenAI/ai-model-prices --sort output --json
+```
+
+It reads the latest data from this repository and works offline with the bundled copy (`--offline`).
+Token costs use the standard list price; long-context, batch and regional prices are not modelled.
+If no cached price is listed for a model, `--cached` tokens are charged at its input price.
+
 ## Quick look
 
 <!-- AUTO:START -->
