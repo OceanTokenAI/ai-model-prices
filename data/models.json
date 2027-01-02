@@ -1,5 +1,5 @@
 {
- "as_of": "2027-01-01",
+ "as_of": "2027-01-02",
  "source": "https://oceantoken.ai/models",
  "license": "CC-BY-4.0",
  "models": [
@@ -1736,6 +1736,7 @@
     "web_search"
    ],
    "added": "2025-11-13",
+   "retires": "2027-04-01",
    "pricing": {
     "cached_input_per_1m_tokens": 0.125,
     "input_per_1m_tokens": 1.25,
@@ -1804,6 +1805,7 @@
     "web_search"
    ],
    "added": "2026-02-24",
+   "retires": "2027-04-01",
    "pricing": {
     "cached_input_per_1m_tokens": 0.175,
     "input_per_1m_tokens": 1.75,
@@ -1907,6 +1909,7 @@
    ],
    "knowledge_cutoff": "2025-08-31",
    "added": "2026-03-17",
+   "retires": "2027-04-01",
    "pricing": {
     "cached_input_per_1m_tokens": 0.02,
     "input_per_1m_tokens": 0.2,

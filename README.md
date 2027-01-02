@@ -34,7 +34,7 @@ publisher's own price page; anything we could not match, or that the page does n
 ## Quick look
 
 <!-- AUTO:START -->
-_Last updated: **2027-01-01** (UTC). 87 models in `data/models.json`._
+_Last updated: **2027-01-02** (UTC). 87 models in `data/models.json`._
 
 ### Latest changes
 
@@ -84,12 +84,9 @@ Every other model is in [`data/llm.csv`](data/llm.csv). **Checked** links the pu
 | [openai/gpt-4.1](https://oceantoken.ai/models/openai/gpt-4.1) | $2.00 | $0.50 | $8.00 | 1,047,576 | [yes](https://developers.openai.com/api/docs/models/gpt-4.1) |
 | [openai/gpt-4o](https://oceantoken.ai/models/openai/gpt-4o) | $2.50 | $1.25 | $10.00 | 128,000 | [yes](https://developers.openai.com/api/docs/models/gpt-4o) |
 | [openai/gpt-5-mini](https://oceantoken.ai/models/openai/gpt-5-mini) | $0.25 | — | $2.00 | 400,000 | [yes](https://developers.openai.com/api/docs/models/gpt-5-mini) |
-| [openai/gpt-5.1](https://oceantoken.ai/models/openai/gpt-5.1) | $1.25 | $0.125 | $10.00 | 400,000 | [yes](https://developers.openai.com/api/docs/models/gpt-5.1) |
 | [openai/gpt-5.2](https://oceantoken.ai/models/openai/gpt-5.2) | $1.75 | $0.175 | $14.00 | 400,000 | [yes](https://developers.openai.com/api/docs/pricing) |
-| [openai/gpt-5.3-codex](https://oceantoken.ai/models/openai/gpt-5.3-codex) | $1.75 | $0.175 | $14.00 | 400,000 | [yes](https://developers.openai.com/api/docs/models/gpt-5.3-codex) |
 | [openai/gpt-5.4](https://oceantoken.ai/models/openai/gpt-5.4) | $2.50 | $0.25 | $15.00 | 1,050,000 | [yes](https://developers.openai.com/api/docs/pricing) |
 | [openai/gpt-5.4-mini](https://oceantoken.ai/models/openai/gpt-5.4-mini) | $0.75 | $0.075 | $4.50 | 400,000 | [yes](https://developers.openai.com/api/docs/pricing) |
-| [openai/gpt-5.4-nano](https://oceantoken.ai/models/openai/gpt-5.4-nano) | $0.20 | $0.02 | $1.25 | 400,000 | [yes](https://developers.openai.com/api/docs/models/gpt-5.4-nano) |
 | [openai/gpt-5.5](https://oceantoken.ai/models/openai/gpt-5.5) | $5.00 | $0.50 | $30.00 | 1,050,000 | [yes](https://developers.openai.com/api/docs/pricing) |
 | [openai/gpt-5.5-pro](https://oceantoken.ai/models/openai/gpt-5.5-pro) | $30.00 | — | $180.00 | 1,050,000 | [yes](https://developers.openai.com/api/docs/pricing) |
 | [openai/gpt-5.6-luna](https://oceantoken.ai/models/openai/gpt-5.6-luna) | $0.20 | $0.02 | $1.20 | 1,050,000 | [yes](https://developers.openai.com/api/docs/pricing) |
